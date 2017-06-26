@@ -1,0 +1,15 @@
+- Card
+- Board
+- Player
+- Pokemon
+- Energy
+- Trainer Card
+- Battle
+- Deck
+- Hand
+- Rewards
+- Graveyard
+- Bench
+- Ability
+- Effect
+- Cost
