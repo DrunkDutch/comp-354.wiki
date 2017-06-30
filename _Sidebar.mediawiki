@@ -1,3 +1,5 @@
 * [[Home|Home]]
 * [[Getting Started|Getting Started]]
 * [[Domain Model|Domain Model]]
+* [[Implemented-Cards-Table|Cards]]
+* [[Implemented-Abilities-Table|Abilities]]
