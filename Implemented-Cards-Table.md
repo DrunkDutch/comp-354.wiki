@@ -15,9 +15,9 @@
 | 13  | Ducklett  | Pokemon  | Basic    | 21  | ❌  |
 | 14  | Purugly  | Pokemon  | Stage 1  |22, 23   | ❌  |
 | 15  | Manectric  | Pokemon  | Stage 1  | 24, 25  | ❌  |
-| 16  | Electrike  | Pokemon  | Basic    | 26  | ❌  |
+| 16  | Electrike  | Pokemon  | Basic    | 26  | ✅  |
 | 17  | Electivire  | Pokemon  | Stage 1 (Electrike)  | 27, 28  |❌   |
-| 18  | Electabuzz  | Pokemon  | Basic    | 29  | ❌  |
+| 18  | Electabuzz  | Pokemon  | Basic    | 29  | ✅  |
 | 19  | Helioptile  | Pokemon  | Basic    | 14, 30  | ❌  |
 | 20  |   |   |   |   |   |
 | 21  |   |   |   |   |   |
