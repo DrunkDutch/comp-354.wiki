@@ -1,6 +1,6 @@
-#Introduction
+# Introduction
 
-##Purpose
+## Purpose
 The purpose of this document is to provide an architectural overview of the various aspects of
 the Pokeno applications via various perspectives and the usage of UML and sequential diagrams.
 This document will detail the various details of the development of this program using the
