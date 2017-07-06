@@ -39,7 +39,7 @@ __Scenarios__
 __Subsequent Use Cases__
 * [UC02 - Start Game](#UC02)
 
-## <a name="UC02>UC02</a> - Start Game
+## <a name="UC02">UC02</a> - Start Game
 
 This use case describes the process in which the game will follow in order to start a game up until the players can perform their first turn
 
