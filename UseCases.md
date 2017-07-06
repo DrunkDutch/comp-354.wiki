@@ -17,8 +17,8 @@ __Status__
 [Completed](https://github.com/DrunkDutch/comp-354/issues/55)
 
 __Pre-Conditions__
-* [REQ01](Requirements.md#REQ01)
-* [REQ02](Requirements.md#REQ02)
+* [REQ01](https://github.com/DrunkDutch/comp-354/wiki/Requirements#REQ01)
+* [REQ02](https://github.com/DrunkDutch/comp-354/wiki/Requirements#REQ02)
 
 __Flow of Events__
 

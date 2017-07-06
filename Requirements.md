@@ -51,7 +51,7 @@ Acceptance Criteria:
 Acceptance Criteria:
 * See [REQ01- As a player, I would like to load a deck, so that I can start a game](#REQ01)
 * Hand must have at least 1 playable pokemon
-* If hand does not have a valid pokemon, apply mulligans until hand is valid(See [UC04](UseCases.md#UC04))
+* If hand does not have a valid pokemon, apply mulligans until hand is valid(See [UC04](https://github.com/DrunkDutch/comp-354/wiki/UseCases#UC04))
 
 Test Cases:
 
@@ -73,4 +73,4 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 * [REQ02](#REQ02)
-* If the program is launched on a computer with an up to date version of Java a board must appear and a game must start ([See UC02](UseCases.md#UC02))
+* If the program is launched on a computer with an up to date version of Java a board must appear and a game must start ([See UC02](https://github.com/DrunkDutch/comp-354/wiki/UseCases#UC02))
