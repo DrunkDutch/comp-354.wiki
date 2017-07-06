@@ -1,6 +1,6 @@
 # Requirements
 
-## REQ01 - As a player, I would like to load a deck, so that I can start a game
+## <a name="REQ01">REQ01</a> - As a player, I would like to load a deck, so that I can start a game
 [Github Issue Link](https://github.com/DrunkDutch/comp-354/issues/2
 )
 
@@ -15,7 +15,7 @@ Test Name | Input | Output | Passing | Source |
 -----|------------|---------|-------|---------|
 Test Deck Creation | Card File, Abilities File | Deck | Yes | [DeckCreatorTest.java](https://github.com/DrunkDutch/comp-354/blob/master/src/test/java/com/dmens/pokeno/UtilsTest/DeckCreatorTest.java)
 
-## REQ01.1 - Parsing the cards
+## <a name="REQ01.1">REQ01.1</a> - Parsing the cards
 [Github issue link](https://github.com/DrunkDutch/comp-354/issues/3)
 
 Acceptance Criteria:
@@ -27,7 +27,7 @@ Test Name | Input | Output | Passing | Source |
 -----|------------|---------|-------|---------|
 Test Card Passing | Card File | Card | Yes |[CardParserTest.java](https://github.com/DrunkDutch/comp-354/blob/master/src/test/java/com/dmens/pokeno/UtilsTest/CardParserTest.java)
 
-## REQ01.2 - Parsing Abilities
+## <a name="REQ01.2">REQ01.2</a> - Parsing Abilities
 
 
 Acceptance Criteria:
@@ -38,3 +38,39 @@ Test Cases:
 Test Name | Input | Output | Passing | Source |
 -----|------------|---------|-------|---------|
 Test Ability Parsing | Abilities File | Ability | Yes | [AbilityParserTest.java](https://github.com/DrunkDutch/comp-354/blob/master/src/test/java/com/dmens/pokeno/UtilsTest/AbilityParserTest.java)
+
+## <a name="REQ02">REQ02</a> - As a player, I would like to see a board, so that I can play the game
+[Github issue link](https://github.com/DrunkDutch/comp-354/issues/5)
+
+Acceptance Criteria:
+* The user is able to see active pokemon
+
+## <a name="REQ03">REQ03</a> - As a player, I would like to start a game with a hand of cards, so that I can start a match
+[Github issue link](https://github.com/DrunkDutch/comp-354/issues/11)
+
+Acceptance Criteria:
+* See [REQ01- As a player, I would like to load a deck, so that I can start a game](#REQ01)
+* Hand must have at least 1 playable pokemon
+* If hand does not have a valid pokemon, apply mulligans until hand is valid(See [UC04](UseCases.md#UC04))
+
+Test Cases:
+
+## <a name="REQ03.1">REQ03.1</a> - As a player, I would like to draw cards from the deck, so that I can place them in my hand or on the board
+
+
+Acceptance Criteria:
+* Be able to draw cards at the beginning of each turn
+* Be able to use effects and cards that let me draw cards
+
+## <a name="REQ03.2">REQ03.2</a> - As a player, I want to be able to place cards as rewards, so that I can receive them when I win a battle
+
+Acceptance Criteria:
+* There are 6 reward cards available for each player at game start
+* When a player is defeated the player that defeated them draws a reward card
+
+
+## <a name="REQ04">REQ04</a> - The program will run on any computer with the most recent version of Java installed
+
+Acceptance Criteria:
+* [REQ02](#REQ02)
+* If the program is launched on a computer with an up to date version of Java a board must appear and a game must start ([See UC02](UseCases.md#UC02))
