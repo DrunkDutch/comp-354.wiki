@@ -3,7 +3,7 @@
 * [[Getting Started|Getting Started]]
 * [[Introduction|Introduction]]
 * [[Requirements|Requirements]]
-* [[Use Cases|UseCases]]
+* [[UseCases|Use Cases]]
 * [[Domain Model|Domain Model]]
 * [[Implemented-Cards-Table|Cards]]
 * [[Implemented-Abilities-Table|Abilities]]
