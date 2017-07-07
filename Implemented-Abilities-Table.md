@@ -66,11 +66,11 @@
 | 64  | Twinkle  | applystat  | opponent-active  |  asleep | ❌  |
 | 65  | Fake Out |  damage + condition | opponent-active + Condition(flip)  | 30 + paralyzed  | ❌ |
 | 66  | Ambush | damage  |  opponent-active + Condition(flip) |  40/70 | ❌  |
-| 67  | Floral Crown  |   |   |   |   |
+| 67  | Floral Crown  | heal | self  | 20  | ❌  |
 | 68  | Poké Ball  | search  | your  |  1 |  ❌ |
-| 69  | Shauna  |  deck |   |   |   |
-| 70  | Pokémon Fan Club  |   |   |   |   |
-| 71  | Switch  |   |   |   |   |
-| 72  | Energy Switch  |   |   |   |   |
-| 73  | Red Card  |   |   |   |   |
-| 74  | Wally  |   |   |   |   |
+| 69  | Shauna  |  shuffle + draw |  your | shuffle hand + draw 5 cards  | ❌  |
+| 70  | Pokémon Fan Club  |  search + shuffle  |  your | add Base Pokemon (2) to hand + shuffle  | ❌  |
+| 71  | Switch  |  swap | your-active + your-bench  | N/A  | ❌  |
+| 72  | Energy Switch  | reenergize  | your  |  N/A | ❌  |
+| 73  | [Red Card](https://bulbapedia.bulbagarden.net/wiki/File:RedCardXY124.jpg)  |  shuffle + draw | opponent:deck  | draw 4 cards  |  ❌ |
+| 74  | [Wally](http://www.pokemon.com/us/pokemon-tcg/pokemon-cards/xy-series/xy6/94/)  | search + shuffle  | your  |  1 |   |❌|
