@@ -32,7 +32,7 @@
 | 30  | Destructive Beam  | Condition (Flip) + deenergize  | opponent-active  | 1  | ❌  |
 | 31  | Tierno  | Draw  |   | 3  | ❌ |
 | 32  | Potion  | Heal  |  your | 30  |  ❌ |
-| 33  | [Misty's Determination](http://shop.tcgplayer.com/pokemon/xy-evolutions/mistys-determination-full-art  |  Condition (Discard 1 card) + Search + Shuffle | your  | 1  |  ❌ |
+| 33  | [Misty's Determination](http://shop.tcgplayer.com/pokemon/xy-evolutions/mistys-determination-full-art)  |  Condition (Discard 1 card) + Search + Shuffle | your  | 1  |  ❌ |
 | 34  | Pokémon Center Lady  | Heal + Destat  | your  | 60  | ❌ |
 | 35  | Clemont  | Search  | your  | 4  | ❌  |
 | 36  | [Ear Influence](http://www.pojo.com/COTD/2014/Jul/14.shtml)  |  redamage |  opponent | damage of target  | ❌  |
