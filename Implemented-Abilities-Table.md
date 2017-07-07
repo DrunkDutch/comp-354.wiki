@@ -30,7 +30,7 @@
 | 28  | Electroslug  | Damage  | opponent-active  | 90  | ✅  |
 | 29  | Knuckle Punch 2  | Damage  | opponent-active  | 20  | ✅  |
 | 30  | Destructive Beam  | Condition (Flip) + deenergize  | opponent-active  | 1  | ❌  |
-| 31  | Tierno  | Draw  | your  | 3  | ❌ |
+| 31  | Tierno  | Draw  | your  | 3  | ✅ |
 | 32  | Potion  | Heal  |  your | 30  |  ❌ |
 | 33  | [Misty's Determination](http://shop.tcgplayer.com/pokemon/xy-evolutions/mistys-determination-full-art)  |  Condition (Discard 1 card) + Search + Shuffle | your  | 1  |  ❌ |
 | 34  | Pokémon Center Lady  | Heal + Destat  | your  | 60  | ❌ |
