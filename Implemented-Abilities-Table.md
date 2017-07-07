@@ -16,10 +16,10 @@
 | 14  | Pound | Damage  | opponent-active  |  30 | ✅  |
 | 15  | Clamp Crush  | Damage + condition    | opponent-active+  | 30  | ❌  |
 | 16  | Spike Cannon  | Damage + condition  | Opponent-active  | 30  | ❌  |
-| 17  | Spiral Drain  | Damage + Heal  | opponent-active + your-active  | 20/20  | ❌  |
+| 17  | Spiral Drain  | Damage + Heal  | opponent-active/your-active  | 20/20  | ❌  |
 | 18  | Aurora Beam  | Damage  | opponent-active  | 80  | ✅  |
 | 19  | Wing Attack  | Damage  | opponent-active  | 20  | ✅  |
-| 20  | Brave Bird  | Damage  | opponent-active + your-active  | 80/20  | ❌  |
+| 20  | Brave Bird  | Damage  | opponent-active/your-active  | 80/20  | ❌  |
 | 21  | Lunge  | Damage + Condition  | opponent-active  | 20  | ❌  |
 |  22 | Slash  | Damage  | opponent-active  |   | ✅  |
 | 23  | Nyan Press  | Damage + Condition + Status  | opponent-active  | 40/40  | ❌  |
@@ -35,7 +35,7 @@
 | 33  | Misty's Determination  |   |   |   | ❌  |
 | 34  | Pokémon Center Lady  | heal/destat    | choice(your)/last  | 60  | ❌  |
 | 35  |  Clemont | search  | your(deck)  | 4 energies  | ❌  |
-| 36  |  Ear Influence | redamage  | choice(opponent->opponent)  | count  | ❌  |
+| 36  |  Ear Influence | redamage  | choice  | count  | ❌  |
 | 37  | Psychic  | Damage | opponent-active  | 60/count  |  ❌ |
 | 38  | Hug  | Damage/Apply stat  | opponent-active  | 30  |  ❌ |
 | 39  | Wish  |  search | your(deck)  | 1  |  ❌ |
