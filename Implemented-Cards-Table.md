@@ -19,41 +19,42 @@
 | 17  | Electivire  | Pokemon  | Stage 1 (Electrike)  | 27, 28  |❌   |
 | 18  | Electabuzz  | Pokemon  | Basic    | 29  | ✅  |
 | 19  | Helioptile  | Pokemon  | Basic    | 14, 30  | ❌  |
-| 20  |   |   |   |   |   |
-| 21  |   |   |   |   |   |
-| 22  |   |   |   |   |   |
-| 23  |   |   |   |   |   |
-| 24  |   |   |   |   |   |
-| 25  |   |   |   |   |   |
-| 26  |   |   |   |   |   |
-| 27  |   |   |   |   |   |
-| 28  |   |   |   |   |   |
-| 29  |   |   |   |   |   |
-| 30  |   |   |   |   |   |
-| 31  |   |   |   |   |   |
-| 32  |   |   |   |   |   |
-| 33  |   |   |   |   |   |
-| 34  |   |   |   |   |   |
-| 35  |   |   |   |   |   |
-| 36  |   |   |   |   |   |
-| 37  |   |   |   |   |   |
-| 38  |   |   |   |   |   |
-| 39  |   |   |   |   |   |
-| 40  |   |   |   |   |   |
-| 41  |   |   |   |   |   |
-| 42  |   |   |   |   |   |
-| 43  |   |   |   |   |   |
-| 44  |   |   |   |   |   |
-| 45  |   |   |   |   |   |
-| 46  |   |   |   |   |   |
-| 47  |   |   |   |   |   |
-| 48  |   |   |   |   |   |
-| 49  |   |   |   |   |   |
-| 50  |   |   |   |   |   |
-| 51  |   |   |   |   |   |
-| 52  |   |   |   |   |   |
-| 53  |   |   |   |   |   |
-| 54  |   |   |   |   |   |
-| 55  |   |   |   |   |   |
-| 56  |   |   |   |   |   |
-| 57  |   |   |   |   |   |
+| 20  | Tierno  | trainer    | supporter  |  31 | ❌  |
+| 21  | Potion | trainer    | item  |  32 | ❌  |
+| 22  | Misty's Determination  | trainer    | supporter    | 33  | ❌  |
+| 23  | Pokémon Center Lady  | trainer  | supporter  | 34  |  ❌ |
+| 24  |  Clemont | trainer  |  supporter |  35 | ❌  |
+| 25  | Lightning  | energy  | Lightning  |   | ✅  |
+| 26  | Water  | energy  | Water  |   | ✅  |
+| 27  | #  |  # |  # | #  | #  |
+| 28  | Meowstic  | pokemon  | stage-one(Espurr)  |  36,37 | ❌  |
+| 29  | Jynx  | pokemon  | basic  | 38  | ❌  |
+| 30  | Jirachi | pokemon  | basic  | 39,40  |  ❌ |
+| 31  | Meowth  | pokemon  | basic  | 41  | ❌  |
+| 32  | Meowth  | pokemon  | basic  | 42  | ❌  |
+| 33  | Machop  | pokemon  |  basic | 43  | ✅  |
+| 34  | Doduo  | pokemon  |  basic | 44,45  | ❌  |
+| 35  | Dodrio  | pokemon  | stage-one(Doduo)  |  46 | ❌  |
+| 36  |  Geodude | pokemon  |  basic | 47,48  | ❌  |
+| 37  |  Zubat | pokemon  | basic  | 49  |  ✅ |
+| 38  |  Haunter | pokemon  | stage-one(Gastly)  | 50  | ❌  |
+| 39  |  Gastly | pokemon  | basic  | 51  | ❌  |
+| 40  |  Diglett | pokemon  | basic  | 52,53 | ❌  |
+| 41  |  Dugtrio | pokemon  | stage-one(Diglett)  | 54,55  | ❌  |
+| 42  |  # | #  |  # | #  | #  |
+| 43  |  Slowpoke | pokemon  | basic  | 57,58  | ❌  |
+| 44  | Hitmonlee  | pokemon  | basic  | 59,60  |  ❌ |
+| 45  | Hitmonchan  | pokemon  | basic  | 61,62  | ❌  |
+| 46  | Machoke  |  pokemon | stage-one(Machop)  | 63  | ❌  |
+| 47  |  Espurr | pokemon  |  basic | 64  | ❌  |
+| 48  |  Persian |  pokemon | stage-one(Meowth)  | 65,66  | ❌  |
+| 49  | Floral Crown  | trainer  |  item | 67  | ❌  |
+| 50  |  Poké Ball | trainer  | item  |  68 |  ❌ |
+| 51  | Shauna  | trainer  |  supporter | 69  | ❌  |
+| 52  |  Pokémon Fan Club | trainer  |  supporter   | 70 | ❌   |
+| 53  | Switch  |  trainer | item  | 71  |  ❌ |
+| 54  |  Energy Switch | trainer  | item  | 72  | ❌  |
+| 55  | Red Card  | trainer  | item  |  73 | ❌   |
+| 56  | Wally  | trainer  | supporter  | 74  |  ❌ |
+| 57  | Fight  | energy  |  fight |   | ✅  |
+| 58  | Psychic | energy | psychic  |   | ✅  |
