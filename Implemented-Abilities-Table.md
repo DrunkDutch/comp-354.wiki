@@ -1,6 +1,6 @@
 | ID  | Name  | Effect  | Target  | Value  |  Implemented |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 1  | Act Cute  | Deck  | Them  |   | ❌  |
+| 1  | Act Cute  | Deck  | them  | 1  | ❌  |
 | 2  | Scratch  | Damage  | opponent-active  |  20 |  ✅ |
 | 3  | Quick Attack  | Damage/Condition  |  opponent-active | 10/30  | ❌ |
 | 4  | Flying Elekick| Damage  | opponent-active  |  20 |  ✅ |
