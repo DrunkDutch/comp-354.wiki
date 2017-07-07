@@ -42,27 +42,27 @@
 | 40  | Heart Sign  | Damage  | Opponent-active  | 50  | ✅ |
 | 41  | Act Tough  | Damage/Condition  | opponent-active  | 20  | ❌  |
 | 42  | Exhausted Tackle  |   |   |   | ❌  |
-| 43  | Knuckle Punch  |   |   |   | ❌ |
+| 43  | Knuckle Punch  | Damage  | opponent-active  | 10  | ✅ |
 | 44  | Double Stab  |   |   |   | ❌  |
 | 45  | Doduo Delivery  |   |   |   | ❌  |
 | 46  | Fury Attack  |   |   |   | ❌  |
-| 47  | Rollout  |   |   |   | ❌  |
+| 47  | Rollout  | Damage  | opponent-active  |  10 | ✅  |
 | 48  | Flail  |   |   |   | ❌  |
 | 49  | Skill Dive  |   |   |   | ❌  |
 | 50  | Poison Ring  |   |   |   |  ❌ |
 | 51  | Sleep Poison  |   |   |   |  ❌ |
 | 52  | Mine  |   |   |   |  ❌ |
-| 53  | Mud Slap  |   |   |   | ❌  |
+| 53  | Mud Slap  | Damage  | opponent-active  | 20  | ✅  |
 | 54  | Earthquake  |   |   |   | ❌  |
-| 55  | Rock Tumble  |   |   |   |  ❌ |
-| 56  | Scratch  |   |   |   | ❌  |
+| 55  | Rock Tumble  | Damage  | opponent-active  | 60  |  ✅ |
+| 56  | Scratch  | Damage  | opponent-active  |  10 | ✅  |
 | 57  | Spacing Out  |   |   |   | ❌ |
 | 58  |  Scavenge |   |   |   | ❌  |
-| 59  | Stretch Kick  |   |   |   |  ❌ |
-| 60  | Spiral Kick  |   |   |   | ❌  |
+| 59  | Stretch Kick  | Damage   | opponent-bench  | 30  |  ❌ |
+| 60  | Spiral Kick  |  Damage | opponent-active  |  30 | ✅  |
 | 61  | Bullet Punch  |   |   |   | ❌  |
-| 62  | Mach Cross  |   |   |   | ❌  |
-| 63  | Beatdown  |   |   |   | ❌ |
+| 62  | Mach Cross  | Damage   | opponent-active  | 60  | ✅  |
+| 63  | Beatdown  |  Damage | opponent-active  | 40  | ✅ |
 | 64  | Twinkle  |   |   |   |  ❌ |
 | 65  | Fake Out  |   |   |   | ❌  |
 | 66  | Ambush  |   |   |   | ❌  |
