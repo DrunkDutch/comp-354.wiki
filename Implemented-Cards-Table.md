@@ -16,10 +16,10 @@
 | 14  | Purugly  | Pokemon  | Stage 1  |22, 23   | ❌  |
 | 15  | Manectric  | Pokemon  | Stage 1  | 24, 25  | ❌  |
 | 16  | Electrike  | Pokemon  | Basic    | 26  | ✅  |
-| 17  | Electivire  | Pokemon  | Stage 1 (Electrike)  | 27, 28  |❌   |
+| 17  | Electivire  | Pokemon  | Stage 1 (Electrike)  | 27, 28  |✅   |
 | 18  | Electabuzz  | Pokemon  | Basic    | 29  | ✅  |
 | 19  | Helioptile  | Pokemon  | Basic    | 14, 30  | ❌  |
-| 20  | Tierno  | trainer    | supporter  |  31 | ❌  |
+| 20  | Tierno  | trainer    | supporter  |  31 | ✅  |
 | 21  | Potion | trainer    | item  |  32 | ❌  |
 | 22  | Misty's Determination  | trainer    | supporter    | 33  | ❌  |
 | 23  | Pokémon Center Lady  | trainer  | supporter  | 34  |  ❌ |
@@ -45,7 +45,7 @@
 | 43  |  Slowpoke | pokemon  | basic  | 57,58  | ❌  |
 | 44  | Hitmonlee  | pokemon  | basic  | 59,60  |  ❌ |
 | 45  | Hitmonchan  | pokemon  | basic  | 61,62  | ❌  |
-| 46  | Machoke  |  pokemon | stage-one(Machop)  | 63  | ❌  |
+| 46  | Machoke  |  pokemon | stage-one(Machop)  | 63  | ✅  |
 | 47  |  Espurr | pokemon  |  basic | 64  | ❌  |
 | 48  |  Persian |  pokemon | stage-one(Meowth)  | 65,66  | ❌  |
 | 49  | Floral Crown  | trainer  |  item | 67  | ❌  |
