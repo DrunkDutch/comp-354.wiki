@@ -36,7 +36,7 @@
 | 34  | Pokémon Center Lady  | heal/destat    | choice(your)/last  | 60  | ❌  |
 | 35  |  Clemont | search  | your(deck)  | 4 energies  | ❌  |
 | 36  |  Ear Influence | redamage  | choice(opponent->opponent)  | count  | ❌  |
-| 37  | Psychic  | Damage | opponent-active  | 60/count*10  |  ❌ |
+| 37  | Psychic  | Damage | opponent-active  | 60/count  |  ❌ |
 | 38  | Hug  | Damage/Apply stat  | opponent-active  | 30  |  ❌ |
 | 39  | Wish  |  search | your(deck)  | 1  |  ❌ |
 | 40  | Heart Sign  | Damage  | Opponent-active  | 50  | ✅ |
