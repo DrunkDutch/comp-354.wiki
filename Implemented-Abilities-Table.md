@@ -42,33 +42,33 @@
 | 40  | Heart Sign | damage | opponent-active  | 50  |❌ |
 | 41  | Act Tough  | damage  | opponent-active + Condition  | 10/30  | ❌  |
 | 42  | Exhausted Tackle  | damage  | Condition(Flip) ? opponent-active : your-active | 30  |  ❌  |
-| 43  | Knuckle Punch  |   |   |   |   |
-| 44  | Double Stab  |   |   |   |   |
-| 45  | Doduo Delivery  |   |   |   |   |
-| 46  |Fury Attack   |   |   |   |   |
-| 47  |Rollout |   |   |   |   |
-| 48  | Flail  |   |   |   |   |
-| 49  | Skill Dive  |   |   |   |   |
-| 50  | Posion Ring  |   |   |   |   |
-| 51  | Sleep Poison  |   |   |   |   |
-| 52  | Mine |   |   |   |   |
-| 53  | Mud Slap  |   |   |   |   |
-| 54  | Earthquake  |   |   |   |   |
-| 55  | Rock Tumble  |   |   |   |   |
-| 56  | Scratch  |   |   |   |   |
-| 57  | Spacing Out  |   |   |   |   |
-| 58  | Scavenge  |   |   |   |   |
-| 59  | Stretch Kick  |   |   |   |   |
-| 60  | Spiral Kick  |   |   |   |   |
-| 61  | Bullet Punch  |   |   |   |   |
-| 62  | Mach Cross |   |   |   |   |
-| 63  | Beatdown  |   |   |   |   |
-| 64  | Twinkle  |   |   |   |   |
-| 65  | Fake Out |   |   |   |   |
-| 66  | Ambush |   |   |   |   |
+| 43  | Knuckle Punch  | damage  | opponent-active  | 10 | ❌ |
+| 44  | Double Stab  | damage  | Condition(Flip) opponent-active  | 10/20 | ❌   |
+| 45  | Doduo Delivery  | draw | Delivery  |  2 | ❌  |
+| 46  |Fury Attack   |  damage |  opponent-active + 3 * Condition(flip) | 40/160  | ❌ |
+| 47  |Rollout | damage  | opponent-active  |  10 | ❌  |
+| 48  | Flail  |  damage | opponent-active  | your-active damage * 10  | ❌ |
+| 49  | Skill Dive  | damage  | opponent-active  | 10  | ❌ |
+| 50  | Posion Ring  | applystat  | opponent-active  | status:stuck + status:poisoned  | ❌ |
+| 51  | Sleep Poison  | applystat  | Condition(Flip)opponent-active | status:asleep or poisoned  | ❌  |
+| 52  | Mine | search  |   |   |   |
+| 53  | Mud Slap  | damage | opponent-active  | 20  |  ❌ |
+| 54  | Earthquake  | damage  | opponent-active + your-bench  | 60 + 10  | ❌  |
+| 55  | Rock Tumble  | damage  | opponent-active  | 60  |  ❌ |
+| 56  | Scratch  | damage  |  opponent-active | 10  | ❌ |
+| 57  | Spacing Out | heal  | Condition(flip)your-active | 10 | ❌ |
+| 58  | Scavenge  | deenergize  |   |   |   |
+| 59  | Stretch Kick  | damage  | opponent-bench  | 30  | ❌  |
+| 60  | Spiral Kick  | damage | opponent-active  | 30  | ❌ |
+| 61  | Bullet Punch  | damage  | opponent-active + Condition(flip) * 2  | 20/60  | ❌  |
+| 62  | Mach Cross | damage  | opponent-active  | 60  |  ❌ |
+| 63  | Beatdown  | damage  | opponent-active  | 40  |  ❌ |
+| 64  | Twinkle  | applystat  | opponent-active  |  asleep | ❌  |
+| 65  | Fake Out |  damage + condition | opponent-active + Condition(flip)  | 30 + paralyzed  | ❌ |
+| 66  | Ambush | damage  |  opponent-active + Condition(flip) |  40/70 | ❌  |
 | 67  | Floral Crown  |   |   |   |   |
-| 68  | Poké Ball  |   |   |   |   |
-| 69  | Shauna  |   |   |   |   |
+| 68  | Poké Ball  | search  | your  |  1 |  ❌ |
+| 69  | Shauna  |  deck |   |   |   |
 | 70  | Pokémon Fan Club  |   |   |   |   |
 | 71  | Switch  |   |   |   |   |
 | 72  | Energy Switch  |   |   |   |   |
