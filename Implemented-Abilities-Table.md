@@ -31,46 +31,46 @@
 | 29  | Knuckle Punch 2  | Damage  | opponent-active  | 20  | ✅  |
 | 30  | Destructive Beam  | Condition (Flip) + deenergize  | opponent-active  | 1  | ❌  |
 | 31  | Tierno  | Draw  |   | 3  | ❌ |
-| 32  |   |   |   |   |   |
-| 33  |   |   |   |   |   |
-| 34  |   |   |   |   |   |
-| 35  |   |   |   |   |   |
-| 36  |   |   |   |   |   |
-| 37  |   |   |   |   |   |
-| 38  |   |   |   |   |   |
-| 39  |   |   |   |   |   |
-| 40  |   |   |   |   |   |
-| 41  |   |   |   |   |   |
-| 42  |   |   |   |   |   |
-| 43  |   |   |   |   |   |
-| 44  |   |   |   |   |   |
-| 45  |   |   |   |   |   |
-| 46  |   |   |   |   |   |
-| 47  |   |   |   |   |   |
-| 48  |   |   |   |   |   |
-| 49  |   |   |   |   |   |
-| 50  |   |   |   |   |   |
-| 51  |   |   |   |   |   |
-| 52  |   |   |   |   |   |
-| 53  |   |   |   |   |   |
-| 54  |   |   |   |   |   |
-| 55  |   |   |   |   |   |
-| 56  |   |   |   |   |   |
-| 57  |   |   |   |   |   |
-| 58  |   |   |   |   |   |
-| 59  |   |   |   |   |   |
-| 60  |   |   |   |   |   |
-| 61  |   |   |   |   |   |
-| 62  |   |   |   |   |   |
-| 63  |   |   |   |   |   |
-| 64  |   |   |   |   |   |
-| 65  |   |   |   |   |   |
-| 66  |   |   |   |   |   |
-| 67  |   |   |   |   |   |
-| 68  |   |   |   |   |   |
-| 69  |   |   |   |   |   |
-| 70  |   |   |   |   |   |
-| 71  |   |   |   |   |   |
-| 72  |   |   |   |   |   |
-| 73  |   |   |   |   |   |
-| 74  |   |   |   |   |   |
+| 32  | Potion  | heal  | choice(your)  |  30 | ❌  |
+| 33  | Misty's Determination  |   |   |   | ❌  |
+| 34  | Pokémon Center Lady  | heal/destat    | choice(your)/last  | 60  | ❌  |
+| 35  |  Clemont | search  | your(deck)  | 4 energies  | ❌  |
+| 36  |  Ear Influence | redamage  | choice(opponent->opponent)  | count(target:last:source:damage)  | ❌  |
+| 37  | Psychic  | Damage | opponent-active  | 60/count(target:opponent-active:energy)*10  |  ❌ |
+| 38  | Hug  | Damage/Apply stat  | opponent-active  | 30  |  ❌ |
+| 39  | Wish  |  search | your(deck)  | 1  |  ❌ |
+| 40  | Heart Sign  | Damage  | Opponent-active  | 50  | ✅ |
+| 41  | Act Tough  | Damage/Condition  | opponent-active  | 20  | ❌  |
+| 42  | Exhausted Tackle  |   |   |   | ❌  |
+| 43  | Knuckle Punch  |   |   |   | ❌ |
+| 44  | Double Stab  |   |   |   | ❌  |
+| 45  | Doduo Delivery  |   |   |   | ❌  |
+| 46  | Fury Attack  |   |   |   | ❌  |
+| 47  | Rollout  |   |   |   | ❌  |
+| 48  | Flail  |   |   |   | ❌  |
+| 49  | Skill Dive  |   |   |   | ❌  |
+| 50  | Poison Ring  |   |   |   |  ❌ |
+| 51  | Sleep Poison  |   |   |   |  ❌ |
+| 52  | Mine  |   |   |   |  ❌ |
+| 53  | Mud Slap  |   |   |   | ❌  |
+| 54  | Earthquake  |   |   |   | ❌  |
+| 55  | Rock Tumble  |   |   |   |  ❌ |
+| 56  | Scratch  |   |   |   | ❌  |
+| 57  | Spacing Out  |   |   |   | ❌ |
+| 58  |  Scavenge |   |   |   | ❌  |
+| 59  | Stretch Kick  |   |   |   |  ❌ |
+| 60  | Spiral Kick  |   |   |   | ❌  |
+| 61  | Bullet Punch  |   |   |   | ❌  |
+| 62  | Mach Cross  |   |   |   | ❌  |
+| 63  | Beatdown  |   |   |   | ❌ |
+| 64  | Twinkle  |   |   |   |  ❌ |
+| 65  | Fake Out  |   |   |   | ❌  |
+| 66  | Ambush  |   |   |   | ❌  |
+| 67  |  Floral Crown |   |   |   | ❌  |
+| 68  | Poké Ball  |   |   |   |  ❌ |
+| 69  | Shauna  |   |   |   | ❌  |
+| 70  | Pokémon Fan Club  |   |   |   | ❌  |
+| 71  | Switch  |   |   |   | ❌  |
+| 72  |  Energy Switch |   |   |   |  ❌ |
+| 73  | Red Card  |   |   |   | ❌  |
+| 74  | Wally  |   |   |   | ❌  |
