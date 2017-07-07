@@ -15,7 +15,7 @@
 | 13  | Cut  | Damage  | opponent-active  |  30 | ✅  |
 | 14  | Pound | Damage  | opponent-active  |  30 | ✅  |
 | 15  | Clamp Crush  | Damage + condition    | opponent-active+  | 30  | ❌  |
-| 16  | Spike Cannon  | Damage + condition  | Opponent-active  | 30  | ❌  |
+| 16  | Spike Cannon  | Damage + condition  | opponent-active  | 30  | ❌  |
 | 17  | Spiral Drain  | Damage + Heal  | opponent-active + your-active  | 20/20  | ❌  |
 | 18  | Aurora Beam  | Damage  | opponent-active  | 80  | ✅  |
 | 19  | Wing Attack  | Damage  | opponent-active  | 20  | ✅  |
