@@ -2,6 +2,8 @@
 * [[Roles|Roles]]
 * [[Getting Started|Getting Started]]
 * [[Introduction|Introduction]]
+* How To Guides
+** [[How to write tests|How to write tests]]
 * [[Requirements|Requirements]]
 * [[UseCases|Use Cases]]
 * [[Domain Model|Domain Model]]
