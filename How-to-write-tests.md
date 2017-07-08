@@ -27,16 +27,18 @@ _The use of mocks and stubs is very useful for tricking a function that requires
 
 ### Mocking static methods
 We use PowerMock to mock and stub Static methods in classes (Like functions in the controller that call the UI)
-1. Annotate the Test class with : 
+
+1 Annotate the Test class with : 
 
 ```
 @RunWith(PowerMockRunner.class)
 @PrepareForTest(ClassWithStatic.class)
 ```
-2. Mock the static class with PowerMock
+2 Mock the static class with PowerMock
 
 `PowerMockito.mockStatic(ClassWithStatic.class);`
-3. mock or stub the static methods
+
+3 mock or stub the static methods
 
 **CAUTION: methods mocked with Mockito.when(...).thenReturn(...),  still execute the method but return the "thenReturn" result. To completely cut the execution of a method and return the desired result use the stub and method API from PowerMock**
 
