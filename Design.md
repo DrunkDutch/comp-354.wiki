@@ -1,0 +1,33 @@
+## Design
+This program is designed around a Model-View-Controller (MVC) paradigm, with the Driver class
+found in  the [GameController](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/controller/GameController.java) acting as the Controller that takes in all information
+from the [View](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java) which provides the GUI functionality and passes
+the data and commands to the various Models before accepting the returned information and
+passing it to the View to be presented to the user. As shown in the UML diagram below this is
+done using a high-level of abstraction that allows for flexibility in implementation and extensibility,
+this is done without worry about performance issues since all calls are made locally and all arrays
+used are less than 100 indices in size.
+
+## GUI Decisions
+
+The majority of the decisions made for the GUI are made to save screen real-estate. It is easy for
+the screen to get cluttered if there is too much information available at the same time, so the GUI
+was designed as to only show the information needed by the player at any given point.
+Any information that does not need to be shown graphically is shown as a counter. This makes it
+easy to use as well as takes up a small amount of space. It’s easier for a player to look at a
+number as opposed to counting a number of facedown. This is why the reward cards stacks and
+the AI player’s hand are all shown as counters.
+
+The player’s hand and the benches are also shown in a reduced format. This is to save space and
+avoid clutter. If every card was shown in full at the same time it would not only use up a large
+amount of space on the screen but it would be very cluttered and easy to lose track of. The cards
+being shown as names allow the player to easily look through the cards in their hand and on the
+benches without getting lost. Hovering over the names shows the full information of that card so
+no information is lost to this method.
+
+The two active Pokémon are shown in full because they are important to almost all of the
+decisions being made by the player. When the player is deciding what card to play, and which
+attack to use their decision will usually be based on the state of the two active Pokémon. If they
+had to click on or hover over the active Pokémon separately it would take extra time and could
+enable the player to make mistakes if they misremember a value or ability. This way the player
+can take in the entire board without impediment.

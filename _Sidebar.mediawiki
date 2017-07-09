@@ -2,10 +2,12 @@
 * [[Roles|Roles]]
 * [[Getting Started|Getting Started]]
 * [[Introduction|Introduction]]
-* How To Guides
-** [[How to write tests|How to write tests]]
 * [[Requirements|Requirements]]
 * [[UseCases|Use Cases]]
+* [[Design|Design]]
+* [[Deployment|Deployment]]
 * [[Domain Model|Domain Model]]
 * [[Implemented-Cards-Table|Cards]]
 * [[Implemented-Abilities-Table|Abilities]]
+* How To Guides
+** [[How to write tests|How to write tests]]
