@@ -81,4 +81,80 @@ __Scenarios__
 __Subsequent Use Cases__
 * [UC05 - Normal Turn](#UC05)
 
-## UC03
+## <a name="UC03">UC03</a> - Selecting a Pokemon from the hand
+
+This Use case defines the process of selecting a pokemon in the player’s hand and putting that
+pokemon on the game board. Either as an active pokemon or a benched one.
+
+__Actors__
+
+All Players
+
+__Priority__
+
+High
+
+__Status__
+
+Completed
+
+__Pre-Conditions__
+* [UC02](#UC02)
+* [UC05](#UC05)
+
+__Flow of Events__
+1. Use case starts when a player starts their turn
+1. The player selects the pokemon they would like to play
+1. If there is a space on the bench then place pokemon on the bench
+1. Use case ends when the pokemon is on the bench
+
+__Alternative Flow of Events__
+1. Alternative flow starts at the beginning of the game
+1. Player must have at least one playable pokemon in hand ([See REQ03](https://github.com/DrunkDutch/comp-354/wiki/Requirements#REQ03))
+1. Player selects pokemon from hand and puts pokemon in active spot
+1. Use case ends when player has active pokemon
+
+__Scenarios__
+* User tries to place pokemon in a full bench
+
+__Subsequent Use Cases__
+*[UC05 - Normal Turn](#UC05)
+
+## <a name="UC04">UC04</a> - Mulligans
+
+This Use case defines the scenario where a player gets a initial hand that has no playable
+pokemon.
+
+__Actors__
+
+All players
+
+__Priority__
+
+Medium
+
+__Status__
+
+Completed
+
+__Pre-Conditions__
+* [UC02 - Start Game](#UC02)
+
+__Flow of Events__
+1. Use case starts when player gets a hand that has no playable pokemon
+1. Players puts cards back on the deck, reshuffles deck and draws new hand
+1. If both players have invalid hands, both perform step 2 and restart the starting phase. Otherwise, adversary player may draw 1 card
+1.  If hand does not have a playable pokemon again, go back to step 2
+1. Use case ends when both players have a valid hand
+
+__Alternative Flow of Events__
+
+None
+
+__Scenarios__
+* Mulligans happen multiple times
+
+__Subsequent Use Cases__
+* [UC05 - Normal Turn](#UC05)
+
+## <a name="UC05">UC05</a> - Normal Turn
