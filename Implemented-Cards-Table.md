@@ -46,7 +46,7 @@
 | 44  | Hitmonlee  | pokemon  | basic  | 59,60  |  ❌ |
 | 45  | Hitmonchan  | pokemon  | basic  | 61,62  | ❌  |
 | 46  | Machoke  |  pokemon | stage-one(Machop)  | 63  | ✅  |
-| 47  |  Espurr | pokemon  |  basic | 64  | ❌  |
+| 47  |  Espurr | pokemon  |  basic | 64  | ✅  |
 | 48  |  Persian |  pokemon | stage-one(Meowth)  | 65,66  | ❌  |
 | 49  | Floral Crown  | trainer  |  item | 67  | ❌  |
 | 50  |  Poké Ball | trainer  | item  |  68 |  ❌ |
