@@ -20,7 +20,7 @@
 | 18  | Electabuzz  | Pokemon  | Basic    | 29  | ✅  |
 | 19  | Helioptile  | Pokemon  | Basic    | 14, 30  | ❌  |
 | 20  | Tierno  | trainer    | supporter  |  31 | ✅  |
-| 21  | Potion | trainer    | item  |  32 | ❌  |
+| 21  | Potion | trainer    | item  |  32 | ✅  |
 | 22  | Misty's Determination  | trainer    | supporter    | 33  | ❌  |
 | 23  | Pokémon Center Lady  | trainer  | supporter  | 34  |  ❌ |
 | 24  |  Clemont | trainer  |  supporter |  35 | ❌  |
