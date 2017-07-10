@@ -23,6 +23,9 @@ ERRORS!*
 ### Test Code
 ![Test-Hierarchy](images/folder-test.png)
 
+It should be noted though that all regression tests are contained a regression package under com.dmens.pokeno
+All other tests are currently located in a package with the src equivalent package appended with "Test"
+
 
 ### Input File Format
 
