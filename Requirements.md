@@ -59,8 +59,8 @@ Test Cases:
 
 
 Acceptance Criteria:
-* Be able to draw cards at the beginning of each turn
-* Be able to use effects and cards that let me draw cards
+* A player automatically draws a card from their deck at the beginning of each turn
+* Effects and cards that which are supposed to draw cards draw cards from the deck properly
 
 Test Cases:
 
