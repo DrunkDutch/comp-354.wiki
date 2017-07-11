@@ -4,7 +4,7 @@ The application is deployed as a single all-containing executable JAR file for u
 version of the Java 8 JRE. Source code is provided as a Maven project within a git repository
 requiring at least Maven 3 or later and the Java 8 JDK. Compiling from source code is done by
 using any Maven lifecycle command that include the Package stage and can be executed from
-the command line from the root folder of the repository using “mvn package” or via built insupport for Maven in your IDE of choice. If testing of source code is desired it can be run via the
+the command line from the root folder of the repository using “mvn package” or via built in support for Maven in your IDE of choice. If testing of source code is desired it can be run via the
 root folder using “mvn test” or later lifecycle stages. If IDE support is also required, the tests are
 written using the JUnit test framework and should be runnable using most mainstream IDE’s
 built-in JUnit runner functionality
