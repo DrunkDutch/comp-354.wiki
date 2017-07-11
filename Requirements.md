@@ -72,7 +72,7 @@ testMuliggans | Deck | Valid Hand | Yes | [PlayerTest.java](https://github.com/D
 
 Acceptance Criteria:
 * There are 6 reward cards available for each player at game start
-* When a player is defeated the player that defeated them draws a reward card
+* When a Pokemon is defeated the player that defeated them draws a reward card
 
 Test Cases:
 
