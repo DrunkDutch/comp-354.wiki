@@ -6,6 +6,7 @@
 * [[UseCases|Use Cases]]
 * [[Design|Design]]
 * [[UMLDiagrams | UML Diagrams]]
+* [[Scoping and Cost Analysis | Scoping and Cost Analysis]]
 * [[Deployment|Deployment]]
 * [[Development|Development]]
 * [[Domain Model|Domain Model]]
