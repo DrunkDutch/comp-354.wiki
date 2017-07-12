@@ -15,8 +15,8 @@ the screen to get cluttered if there is too much information available at the sa
 was designed as to only show the information needed by the player at any given point.
 Any information that does not need to be shown graphically is shown as a counter. This makes it
 easy to use as well as takes up a small amount of space. It’s easier for a player to look at a
-number as opposed to counting a number of facedown. This is why the reward cards stacks and
-the AI player’s hand are all shown as counters.
+number as opposed to counting a number of facedown cards.
+This is why the reward cards stacks, decks and discard piles are shown as values.
 
 The player’s hand and the benches are also shown in a reduced format. This is to save space and
 avoid clutter. If every card was shown in full at the same time it would not only use up a large
