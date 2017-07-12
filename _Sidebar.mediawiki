@@ -5,6 +5,7 @@
 * [[Requirements|Requirements]]
 * [[UseCases|Use Cases]]
 * [[Design|Design]]
+* [[UMLDiagrams | UML Diagrams]]
 * [[Deployment|Deployment]]
 * [[Development|Development]]
 * [[Domain Model|Domain Model]]
