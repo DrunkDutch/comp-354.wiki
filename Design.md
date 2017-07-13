@@ -39,7 +39,10 @@ orders of magnitudes.
 This separation of functionality means that apart from the [Randomizer class](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/utils/Randomizer.java), these functionalities contained in the above
 mentioned classes can be seen as existing as "fire & forget" code, which are used uniquely at start-up and then never referenced again.
 
-
+In regards to the actual structure of the parsing and creation of the cards and decks it is split into 2 subgroupings of code.
+The first grouping dealing with the actual parsing of the line entries in the 2 source files providing the descriptors for the various
+cards and abilities. The second part of the utility functionality deals with the actual creation of the instances of the various cards and abilities 
+as parsed by the first part of the parser functionality and stored within the various database classes before handing them off to the deck instances assigned to the players.
 ## GUI Decisions
 
 The majority of the decisions made for the GUI are made to save screen real-estate. It is easy for
