@@ -158,3 +158,200 @@ __Subsequent Use Cases__
 * [UC05 - Normal Turn](#UC05)
 
 ## <a name="UC05">UC05</a> - Normal Turn
+
+This Use case defines the process of playing a turn during a pokemon match
+
+__Actors__
+
+All players
+
+__Priority__
+
+High
+
+__Status__
+
+In Progress
+
+__Pre-Conditions__
+* [UC03 - Selecting a Pokemon from the hand](#UC03)
+
+__Flow of Events__
+1. Use case begins when it is the player's turn
+1. User draws a card from the deck
+1. If player wants to play a pokemon
+    1. See [UC03 - Selecting a Pokemon from the hand](#UC03)
+1. If player wants to place an energy card
+    1. See [UC06 - Playing an energy card](#UC06)
+1. If user wants to retreat pokemon
+    1. See [UC07 - Retreating an active pokemon](#UC07)
+1. If player wants to attack
+    1. See [UC08 - Attacking the enemy](#UC08)
+1. Use case ends when player attacks or presses the end turn button
+
+__Alternative Flow of Events__
+
+None
+
+__Scenarios__
+
+None
+
+__Subsequent Use Cases__
+
+
+## <a name="UC06>UC06</a> - Playing an energy card
+
+This Use case defines the process of placing an energy card on an active or benched pokemon
+
+__Actors__
+
+All players
+
+__Priority__
+
+High
+
+__Status__
+
+Completed
+
+__Pre-Conditions__
+* [UC05 - Normal Turn](#UC05)
+* No other instances of this use case this turn
+
+__Flow of Events__
+1. Use case begins when the player decides to play an energy card
+1. Player selects energy to place
+1. Player selects a pokemon on the board to place energy
+1. Use case ends when the player energy card
+
+__Alternative Flow of Events__
+
+None
+
+__Subsequent Use Cases__
+
+None
+
+## <a name="UC07>UC07</a> - Retreating an active pokemon
+
+This Use case defines the process of swapping an active pokemon with a benched pokemon using the Retreat ability
+
+__Actors__
+
+All players
+
+__Priority__
+
+High
+
+__Status__
+
+In-Progress
+
+__Pre-Conditions__
+* [UC05 - Normal Turn](#UC05)
+
+__Flow of Events__
+1. Use case starts when the player decides to retreat an active pokemon
+1. Player selects active pokemon and chooses the retreat option
+1. Player pays cost to retreat in energy as defined by the active pokemon
+1. Pokemon loses the "payed" energy and is replaced by another pokemon on the bench
+1. Use case ends once the former active pokemon is on the bench and the new active pokemon is in play
+
+__Alternative Flow of Events__
+
+None
+
+__Scenarios__
+* Bench is empty
+* Not enough energy to pay retreat cost
+
+__Subsequent Use Cases__
+
+None
+
+##<a name="UC08">UC08</a> - Attacking the enemy
+
+This Use case defines the process of attacking the adversary pokemon
+
+__Actors__
+
+All Players
+
+__Priority__
+
+High
+
+__Status__
+
+In-Progress
+
+__Pre-Conditions__
+* [UC05 - Normal Turn](#UC05)
+* [UC06 - Playing an energy card](#UC06)
+
+__Flow of Events__
+1. Use case begins when a player decides to attack and the associated cost to attack is met
+1. Player chooses attack from the pokemon's ability set
+1. Pokemon attacks the other player's active pokemon, applying the effects of the ability as approriate
+1. If damage is applied to the target pokemon, it's damage counter is incremented
+1. If the amount of damage on target pokemon is larger than its hitpoints it faints
+    1. See [UC09 - Winning a battle](#UC09)
+1. Any non-damage effects and statuses are applied to the targets
+1. Player's turn ends
+1. End of Use case
+
+__Alternative Flow of Events__
+
+None
+
+__Scenarios__
+* Pokemon is under some sort of effect(Sleep, Paralyzed, etc...)
+* Not enough energy to use desired attack
+
+__Subsequent Use Cases__
+* [UC05 - Normal Turn](#UC05)
+
+
+## <a name="UC09">UC09</a> - Winning a battle
+
+This Use case defines the process of defeating your opponent, seeing them driven before you and hearing the 
+lamentations of their women
+
+__Actors__
+
+All players
+
+__Priority__
+
+Medium
+
+__Status__
+
+Completed
+
+__Pre-Conditions__
+* [UC08 - Attacking the enemy](#UC08)
+
+__Flow of Events__
+1. Use case starts when the player attacks an enemy pokemon and the total damage taken surpasses their
+hit points
+1. The target pokemon faints and is removed from the game
+    1. If opponent has no benched pokemon , end use case with current player winning
+1. Winning player gets a reward
+    1. If this is last reward card, end use case with current player winning
+    
+__Alternative Flow of Events__
+
+None
+
+__Scenarios__
+
+None
+
+__Subsequent Use Cases__
+
+None
+    
