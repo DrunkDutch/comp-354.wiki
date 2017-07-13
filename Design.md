@@ -1,15 +1,44 @@
 ## Architecture
-This program is designed around a Model-View-Controller (MVC) paradigm, with the Driver class
-found in  the [GameController](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/controller/GameController.java) acting as the Controller that takes in all information
-from the [View](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java) which provides the GUI functionality and passes
-the data and commands to the various Models before accepting the returned information and
-passing it to the View to be presented to the user. As shown in the UML diagram below this is
-done using a high-level of abstraction that allows for flexibility in implementation and extensibility,
-this is done without worry about performance issues since all calls are made locally and all arrays
-used are less than 100 indices in size.
+The architecture of this application is based around a standard MVC design with a high level of abstraction surrounding 
+the Model aspect with unitary [View](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java) and 
+[GameController](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/controller/GameController.java)
+implementation. Surrounding these core modules is a halo of supporting and utility classes associated primarily with the 
+various Models and not directly associated with the primary architecture decisions.
 
+As will be shown in the UML diagrams shown on this page and elsewhere in this document, the primary components of the Model
+section are the [Player class](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/player/Player.java)
+ and the [Card class](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/card/Card.java) via the 
+ inheriting [Pokemon class](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/card/Pokemon.java)
+ 
+ From these modules it can be seen that all functionality flows through these classes to be accessed by the user via the 
+ [Gameboard.java](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java)
+ class. This is best shown via the package diagram included directly below, with the vast majority of inter-package dependencies within 
+ the project having the [Card package](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/card) as one of the participants
+![Package-Diagram](images/UML/Diagrams/package.png)
 
-![Package-Diagm](images/UML/Diagrams/package.png)
+Some of the key functionality described above is the plethora of [effects](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/effect) and [abilities](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/ability) that are at hand for the user via the various Pokemon and Trainer cards.
+These are further abstracted with various abilities merely being carrier devices for the various effects that are implemented in the game in a manner that allows for those
+cards with said abilities and effects to be able to do so with a lower degree of coupling to ensure that the implementations of the various
+aspects can be done in a manner that is at the very least somewhat independent of each other to the extent possible. This high level of abstraction also helps with the functionality provided by the utility classes described
+below via the flexibility provided by polymorphism and inheritance provided by the Java language.
+
+Surrounding these primary modules are the various classes found in the [Utils](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/utils) and [Database](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/database) packages.
+These packages deal almost entirely with aiding in the initial setup of the game and most importantly with the creation and population
+of the decks used by the players in the game.
+
+The usage of this level of abstraction in regards to the initial setup and deck creation is important since it deal with the parsing
+of user provided input and for security reasons it is always best to sanitize and filter user input to ensure that no 
+un-towards data is provided either knowingly or otherwise (See the common threat of SQL injections and other forms of hostile user input).
+This level of abstraction also allows for a level of transparency between the implementation of the cards and the formatting that their descriptions are provided with.
+
+This high level of abstraction does present some risk factors though in regards to dealing with cascading errors that propagate
+when updated methods and attributes are not properly referenced in the depending classes, potentially causing either compile time or run-time errors, ranging from non-compilation to 
+errors similar to forgetting to "carry a 1" so to speak similar to the basic arithmetic error that can lead to being off by
+orders of magnitudes.
+
+This separation of functionality means that apart from the [Randomizer class](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/utils/Randomizer.java), these functionalities contained in the above
+mentioned classes can be seen as existing as "fire & forget" code, which are used uniquely at start-up and then never referenced again.
+
 
 ## GUI Decisions
 
