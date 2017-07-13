@@ -17,10 +17,10 @@ section are the [Player class](https://github.com/DrunkDutch/comp-354/blob/maste
 ![Package-Diagram](images/UML/Diagrams/package.png)
 
 Some of the key functionality described above is the plethora of [effects](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/effect) and [abilities](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/ability) that are at hand for the user via the various Pokemon and Trainer cards.
-These are further abstracted with various abilities merely being carrier devices for the various effects that are implemented in the game in a manner that allows for those
-cards with said abilities and effects to be able to do so with a lower degree of coupling to ensure that the implementations of the various
-aspects can be done in a manner that is at the very least somewhat independent of each other to the extent possible. This high level of abstraction also helps with the functionality provided by the utility classes described
-below via the flexibility provided by polymorphism and inheritance provided by the Java language.
+These are further abstracted as various abilities are merely carrier devices for the various effects that are implemented in the game. They are implemented in a manner that allows for the
+cards with said abilities and effects to be able to do so with a low degree of coupling. This ensures that the implementations of the various
+aspects can be done in a manner that is at the very least somewhat independent of each other. This high level of abstraction also helps with the functionality provided by the utility classes described
+below. This is done using the flexibility provided by polymorphism and inheritance which are provided by the Java language.
 
 Surrounding these primary modules are the various classes found in the [Utils](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/utils) and [Database](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/database) packages.
 These packages deal almost entirely with aiding in the initial setup of the game and most importantly with the creation and population
