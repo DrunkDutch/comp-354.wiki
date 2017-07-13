@@ -24,9 +24,9 @@ __Flow of Events__
 
 1. Use case starts when player opens the application
 1. The program will read the deck files and generate playable decks accordingly
-1. The player will see the decks in the screen and will be prompted to choose one
-1. After the choosing, the opposing player (AI) will choose its deck
-1. The Graphical User Interface (GUI) will then change the view to the game's board
+1. The player will see the decks on the screen and will be prompted to choose one
+1. After they have chosen the opposing player (AI) will choose its deck
+1. The Graphical User Interface (GUI) will then change the show to the game's board
 1. End of Use case
 
 __Alternative Flow of Events__
