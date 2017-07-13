@@ -223,8 +223,8 @@ __Pre-Conditions__
 __Flow of Events__
 1. Use case begins when the player decides to play an energy card
 1. Player selects energy to place
-1. Player selects a pokemon on the board to place energy
-1. Use case ends when the player energy card
+1. Player selects a Pokemon from those available in the prompt to attach the energy to
+1. Use case ends when the energy is attached to the player's target
 
 __Alternative Flow of Events__
 
@@ -274,7 +274,7 @@ None
 
 ##<a name="UC08">UC08</a> - Attacking the enemy
 
-This Use case defines the process of attacking the adversary pokemon
+This Use case defines the process of attacking the opposing active Pokemon
 
 __Actors__
 
@@ -294,10 +294,10 @@ __Pre-Conditions__
 
 __Flow of Events__
 1. Use case begins when a player decides to attack and the associated cost to attack is met
-1. Player chooses attack from the pokemon's ability set
-1. Pokemon attacks the other player's active pokemon, applying the effects of the ability as approriate
-1. If damage is applied to the target pokemon, it's damage counter is incremented
-1. If the amount of damage on target pokemon is larger than its hitpoints it faints
+1. Player chooses which attack to use from the Pokemon's ability set
+1. Pokemon attacks the other player's active Pokemon, applying the effects of the ability appropriately
+1. If damage is applied to other Pokemon, their damage counters are incremented
+1. If the amount of damage on the target Pokemon is larger than its hitpoints it faints
     1. See [UC09 - Winning a battle](#UC09)
 1. Any non-damage effects and statuses are applied to the targets
 1. Player's turn ends
