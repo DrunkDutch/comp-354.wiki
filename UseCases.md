@@ -112,7 +112,7 @@ __Alternative Flow of Events__
 1. Alternative flow starts at the beginning of the game
 1. Player must have at least one playable pokemon in hand ([See REQ03](https://github.com/DrunkDutch/comp-354/wiki/Requirements#REQ03))
 1. Player selects pokemon from hand and puts pokemon in active spot
-1. Use case ends when player has active pokemon
+1. Use case ends when player has an active pokemon
 
 __Scenarios__
 * User tries to place pokemon in a full bench
