@@ -31,7 +31,7 @@ __Flow of Events__
 
 __Alternative Flow of Events__
 
-When a game finishes and the player chooses to play again, the game will prompt the user to choose a deck again.(In-progress)
+None
 
 __Scenarios__
 * Corrupted deck files
@@ -41,7 +41,7 @@ __Subsequent Use Cases__
 
 ## <a name="UC02">UC02</a> - Start Game
 
-This use case describes the process in which the game will follow in order to start a game up until the players can perform their first turn
+This use case describes the process the game will follow in order to start a new game, up until the players can perform their first turn
 
 __Actors__
 
@@ -63,10 +63,10 @@ __Flow of Events__
 1. The decks are shuffled
 1. Each player draws 7 cards from the deck
     1. See [UC04](#UC04)
-1. If the hand given to the player has one or more playable pokemon
-    1. Prompt the player to select an active pokemon [UC03](#UC03)
-1. Else, if the hand given does not contain a playable pokemon
-    1. Start mulligans until player has atleast one playable pokemon [UC04](#UC04)
+1. If the hand given to the player has one or more playable Pokemon
+    1. Prompt the player to select an active Pokemon [UC03](#UC03)
+1. Else, if the hand given does not contain a playable Pokemon
+    1. Start mulligans until the player has at least one playable Pokemon [UC04](#UC04)
 1. 6 cards are selects as rewards [Github issue](https://github.com/DrunkDutch/comp-354/issues/13)
 1. The order in which the players will play will be decided by a coin flip, where the winning player will start the game
 1. End of Use case
