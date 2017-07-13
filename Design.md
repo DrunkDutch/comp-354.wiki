@@ -1,6 +1,6 @@
 ## Architecture
 The architecture of this application is based around a standard MVC design with a high level of abstraction surrounding 
-the Model aspect with unitary [View](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java) and 
+the Model aspect with self-contained [View](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java) and 
 [GameController](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/controller/GameController.java)
 implementation. Surrounding these core modules is a halo of supporting and utility classes associated primarily with the 
 various Models and not directly associated with the primary architecture decisions.
