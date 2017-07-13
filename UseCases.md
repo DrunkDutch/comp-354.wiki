@@ -200,7 +200,7 @@ None
 __Subsequent Use Cases__
 
 
-## <a name="UC06>UC06</a> - Playing an energy card
+## <a name="UC06">UC06</a> - Playing an energy card
 
 This Use case defines the process of placing an energy card on an active or benched pokemon
 
