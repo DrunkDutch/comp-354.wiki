@@ -234,7 +234,7 @@ __Subsequent Use Cases__
 
 None
 
-## <a name="UC07>UC07</a> - Retreating an active pokemon
+## <a name="UC07">UC07</a> - Retreating an active pokemon
 
 This Use case defines the process of swapping an active pokemon with a benched pokemon using the Retreat ability
 
