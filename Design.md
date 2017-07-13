@@ -1,4 +1,4 @@
-## Design
+## Architecture
 This program is designed around a Model-View-Controller (MVC) paradigm, with the Driver class
 found in  the [GameController](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/controller/GameController.java) acting as the Controller that takes in all information
 from the [View](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java) which provides the GUI functionality and passes
@@ -7,6 +7,9 @@ passing it to the View to be presented to the user. As shown in the UML diagram 
 done using a high-level of abstraction that allows for flexibility in implementation and extensibility,
 this is done without worry about performance issues since all calls are made locally and all arrays
 used are less than 100 indices in size.
+
+
+![Package-Diagm](images/UML/Diagrams/package.png)
 
 ## GUI Decisions
 

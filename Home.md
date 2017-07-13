@@ -2,3 +2,4 @@
 # Pokemon Trading Card Game
 Project Members:
 - Caio Paiva
+- Devin Mens
