@@ -59,4 +59,4 @@
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
 
-## Total Number of Cards Implemented: 22 
+### Total Number of Cards Implemented: 22 
