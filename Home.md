@@ -3,3 +3,9 @@
 Project Members:
 - Caio Paiva
 - Devin Mens
+- Tarik Abou-Saddik
+- Jarrett Werner
+- James Fries
+- Jing Jun
+- Connor Gibson
+- Anthony Dubois
