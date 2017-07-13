@@ -141,10 +141,10 @@ __Pre-Conditions__
 * [UC02 - Start Game](#UC02)
 
 __Flow of Events__
-1. Use case starts when player gets a hand that has no playable pokemon
-1. Players puts cards back on the deck, reshuffles deck and draws new hand
-1. If both players have invalid hands, both perform step 2 and restart the starting phase. Otherwise, adversary player may draw 1 card
-1.  If hand does not have a playable pokemon again, go back to step 2
+1. Use case starts when a player starts the game with a hand that has no playable pokemon
+1. The Player puts their cards back on their deck, reshuffles and draws a new hand
+1. If both players have invalid hands, both perform step 2 and restart the starting phase. Otherwise, the player who did not redraw may draw 1 additional card
+1. If the hand drawn still does not have a playable Pokemon, go back to step 2
 1. Use case ends when both players have a valid hand
 
 __Alternative Flow of Events__
