@@ -1,18 +1,18 @@
 | ID | Name  | Type  | Category  | [[Abilities|Implemented-Abilities-Table]]   | Implemented?  |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | 1  | Glameow  | Pokemon  | Basic  | 1, 2  | ❌   |
-| 2  | Pikachu Libre  | Pokemon  | Basic    | 3, 4  | ❌  |
-| 3  | Pikachu  | Pokemon  | Basic    | 5, 6  | ❌  |
+| 2  | Pikachu Libre  | Pokemon  | Basic    | 3, 4  | ✅  |
+| 3  | Pikachu  | Pokemon  | Basic    | 5, 6  | ✅  |
 | 4  | Raichu  |Pokemon   | Stage 1 (Pikachu)  | 7, 8  | ❌  |
 | 5  | Shellder  | Pokemon  | Basic    | 9  | ✅  |
 | 6  | Seaking  | Pokemon  | Stage 1 (Goldeen)  | 10, 11  | ❌  |
-| 7  | Goldeen  | Pokemon  | Basic    | 12  | ❌  |
+| 7  | Goldeen  | Pokemon  | Basic    | 12  | ✅  |
 |8   | Frogadier  | Pokemon  | Stage 1 (Froakie) |  13 | ❌  |
 | 9  | Froakie  | Pokemon  | Basic    | 14  | ✅ |
 | 10  | Cloyster  | Pokemon  | Stage 1 (Shellder)  | 15, 16  | ❌  |
-| 11  | Suicune  | Pokemon  | Basic    | 17, 18  | ❌  |
-| 12  | Swanna  | Pokemon  | Stage 1 (Ducklett)  | 19, 20  | ❌  |
-| 13  | Ducklett  | Pokemon  | Basic    | 21  | ❌  |
+| 11  | Suicune  | Pokemon  | Basic    | 17, 18  | ✅  |
+| 12  | Swanna  | Pokemon  | Stage 1 (Ducklett)  | 19, 20  | ✅  |
+| 13  | Ducklett  | Pokemon  | Basic    | 21  | ✅  |
 | 14  | Purugly  | Pokemon  | Stage 1  |22, 23   | ❌  |
 | 15  | Manectric  | Pokemon  | Stage 1  | 24, 25  | ❌  |
 | 16  | Electrike  | Pokemon  | Basic    | 26  | ✅  |
@@ -44,7 +44,7 @@
 | 42  |  # | #  |  # | #  | #  |
 | 43  |  Slowpoke | pokemon  | basic  | 57,58  | ❌  |
 | 44  | Hitmonlee  | pokemon  | basic  | 59,60  |  ❌ |
-| 45  | Hitmonchan  | pokemon  | basic  | 61,62  | ❌  |
+| 45  | Hitmonchan  | pokemon  | basic  | 61,62  |✅ |
 | 46  | Machoke  |  pokemon | stage-one(Machop)  | 63  | ✅  |
 | 47  |  Espurr | pokemon  |  basic | 64  | ✅  |
 | 48  |  Persian |  pokemon | stage-one(Meowth)  | 65,66  | ❌  |
