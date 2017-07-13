@@ -58,3 +58,5 @@
 | 56  | Wally  | trainer  | supporter  | 74  |  ❌ |
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
+
+## Total Number of Cards Implemented: 22 (out of the possible 58) 
