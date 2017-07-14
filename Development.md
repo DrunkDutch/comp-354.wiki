@@ -4,7 +4,7 @@ With the usage of a public Github repository, we were able to take advantage of 
 
 The decision was made to use the Continuous Integration suite provided by [CircleCi](https://circleci.com/).
 This suite allows for seamless integration with the repository, with builds triggered for each commit to any branch.
-This is done with a little to no configuration required, with the only configuration we provided being some minor information regarding test artifacts for some brief overview information.
+This is done with little to no configuration. The only configuration required in this case being some minor information regarding test artifacts for some brief overview information.
 
 Execution of the automated tests is done automatically and in a very solid and isolated environment to ensure repeatability and prevent cross build environment contamination.
 
