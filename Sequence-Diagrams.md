@@ -5,5 +5,5 @@
 ![Use Retreat Sequence Diagram](images/SequenceDiagrams/RetreatPokemon.png)
 
 ## Evolving a Pokemon
-![Use Evolve Sequence Diagram](images/SequenceDiagrams/Evolve%Pokemon.png)
+![Use Evolve Sequence Diagram](images/SequenceDiagrams/Evolve%20Pokemon.png)
 
