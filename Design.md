@@ -62,6 +62,8 @@ no information is lost to this method.
 
 Functions that require the player to pick a target use a pop-up notification. When the user selects the card they want to play or the ability that they want to use, if it requires target selection a separate window appears over the standard GUI. This window contains buttons denoting the different possible targets. This pop-up window is used for clarity. By creating a separate window it notifies the user that they must select a target. This helps avoid accidental target selections. If a user didn't realize that they had to select a target they might attack or attach energy to the wrong Pokemon. The pop-up has extra text which confirms what the user wants to do and gives them a clear way to select a target.
 
+There are also simpler pop-up notifications which are used when it is important for the user to know something specific. For example when a Pokemon becomes effected by a status effect a pop-up appears. This is to make sure that the user understands what has happened. The game board has labels which remind the player if Pokemon are currently affected by a status effect but when they are affected for the first time or when the effect wears off a pop-up is used to notify them. This helps avoid mistakes such as a Player attempting to attack with a sleeping Pokemon because they didn't notice it fell asleep.
+
 The two active Pokémon are shown in full because they are important to almost all of the
 decisions being made by the player. When the player is deciding what card to play, and which
 attack to use their decision will usually be based on the state of the two active Pokémon. If they
