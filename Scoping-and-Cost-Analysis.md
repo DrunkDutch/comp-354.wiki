@@ -9,6 +9,6 @@ Overall, we spent a majority of the weeks we had up until the second deliverable
 
 ### Implementing Pokemon Cards 
 
-
+One of our original goals for the second iteration was to try and implement the majority of the Pokemon cards we had left out from the first iteration. 
 
 ### Implementing All Abilities
