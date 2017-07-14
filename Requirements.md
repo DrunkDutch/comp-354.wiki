@@ -28,7 +28,7 @@ Test Name | Input | Output | Passing | Source |
 Test Card Passing | Card File | Card | Yes |[CardParserTest.java](https://github.com/DrunkDutch/comp-354/blob/master/src/test/java/com/dmens/pokeno/UtilsTest/CardParserTest.java)
 
 ## <a name="REQ01.2">REQ01.2</a> - Parsing Abilities
-
+[Github issue link](https://github.com/DrunkDutch/comp-354/issues/4)
 
 Acceptance Criteria:
 * The abilities of the support pokemon should always be parsable
@@ -54,7 +54,10 @@ Acceptance Criteria:
 * If hand does not have a valid pokemon, apply mulligans until hand is valid(See [UC04](https://github.com/DrunkDutch/comp-354/wiki/UseCases#UC04))
 
 Test Cases:
-
+Test Name | Input | Output | Passing | Source |
+-----|------------|---------|-------|---------|
+Test Board Visible |  | Viewable Board | Yes | 
+[CreateGameTest.java](https://github.com/DrunkDutch/comp-354/blob/master/src/test/java/com/dmens/pokeno/system/CreateGameTest.java)
 ## <a name="REQ03.1">REQ03.1</a> - As a player, I would like to draw cards from the deck, so that I can place them in my hand or on the board
 
 
