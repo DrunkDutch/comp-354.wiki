@@ -26,23 +26,23 @@ Surrounding these primary modules are the various classes found in the [Utils](h
 These packages deal almost entirely with aiding in the initial setup of the game and most importantly with the creation and population
 of the decks used by the players in the game.
 
-The usage of this level of abstraction in regards to the initial setup and deck creation is important since it deal with the parsing
-of user provided input and for security reasons it is always best to sanitize and filter user input to ensure that no 
+The usage of this level of abstraction in regards to the initial setup and deck creation is important since it deals with the parsing
+of user provided input. For security reasons it is always best to sanitize and filter user input to ensure that no 
 un-towards data is provided either knowingly or otherwise (See the common threat of SQL injections and other forms of hostile user input).
 This level of abstraction also allows for a level of transparency between the implementation of the cards and the formatting that their descriptions are provided with.
 
 This high level of abstraction does present some risk factors though in regards to dealing with cascading errors that propagate
-when updated methods and attributes are not properly referenced in the depending classes, potentially causing either compile time or run-time errors, ranging from non-compilation to 
-errors similar to forgetting to "carry a 1" so to speak similar to the basic arithmetic error that can lead to being off by
+when updated methods and attributes are not properly referenced in the depending classes. This can potentially cause either compile time or run-time errors. These range from non-compilation to 
+errors similar to forgetting to "carry a 1" so to speak which are similar to the basic arithmetic error that can lead to being off by
 orders of magnitudes.
 
 This separation of functionality means that apart from the [Randomizer class](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/utils/Randomizer.java), these functionalities contained in the above
 mentioned classes can be seen as existing as "fire & forget" code, which are used uniquely at start-up and then never referenced again.
 
 In regards to the actual structure of the parsing and creation of the cards and decks it is split into 2 subgroupings of code.
-The first grouping dealing with the actual parsing of the line entries in the 2 source files providing the descriptors for the various
-cards and abilities. The second part of the utility functionality deals with the actual creation of the instances of the various cards and abilities 
-as parsed by the first part of the parser functionality and stored within the various database classes before handing them off to the deck instances assigned to the players.
+The first grouping which deals with the actual parsing of the line entries in the 2 source files provides the descriptors for the various
+cards and abilities. The second part of the utility functionality deals with the actual creation of the instances of the cards and abilities
+as parsed by the first part of the parser functionality. They are also stored within the various database classes before being handed off to the deck instances assigned to the players.
 ## GUI Decisions
 
 The majority of the decisions made for the GUI are made to save screen real-estate. It is easy for
