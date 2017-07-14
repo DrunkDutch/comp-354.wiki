@@ -1,3 +1,3 @@
-## Implementing All Pokemon
+## Implementing Pokemon Cards
 
 ## Implementing All Abilities
