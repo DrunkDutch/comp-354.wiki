@@ -14,7 +14,3 @@ One of our original goals for the second iteration was to try and implement the 
 ### Implementing All Abilities
 
 Going hand in hand with implementing Pokemon cards, we were unable to implement some complex abilities due to time constraints. In essence, a great many of the complex abilities that would have taken a week to implement properly were left aside (which in turn halted the implementation of some of the Pokemon cards). Although we were able to implement some abilities and conditions on certain Pokemon (e.g. Espurr and the asleep condition), these implementations are also not completely operational, as they are affected some slight bugs that fail to meet some acceptance criteria for the Pokemon TCG game. 
-
-### Implementing Proper Pokemon Retreating (i.e. Ironing out all the kinks)
-
-Although Pokemon retreating, as a functionality, is part of the second deliverable, there still are a few kinks to iron out. 
