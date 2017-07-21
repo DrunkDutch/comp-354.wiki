@@ -5,7 +5,7 @@ Project Members:
 - Devin Mens
 - Tarik Abou-Saddik
 - Jarrett Werner
-- James Fries
+- James Friess
 - Jing Jun
 - Connor Gibson
 - Anthony Dubois
