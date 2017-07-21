@@ -785,7 +785,7 @@ In the case of failed builds or fixed builds, CircleCI sends a notification to t
 [To Table of Contents](#TOC)
 
 # <a name="ImplementedCards">Implemented Cards</a>
-| ID | Name  | Type  | Category  | [[Abilities|Implemented-Abilities-Table]]   | Implemented?  |
+| ID | Name  | Type  | Category  | [Abilities](#ImplementedAbilities)   | Implemented?  |
 |---|---|---|---|---|---|
 | 1  | Glameow  | Pokemon  | Basic  | 1, 2  | ❌   |
 | 2  | Pikachu Libre  | Pokemon  | Basic    | 3, 4  | ✅  |
