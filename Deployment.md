@@ -1,4 +1,4 @@
-## Deployment
+# <a name="Deployment">Deployment</a>
 
 The application is deployed as a single all-containing executable JAR file for usage with the latest
 version of the Java 8 JRE. Source code is provided as a Maven project within a git repository

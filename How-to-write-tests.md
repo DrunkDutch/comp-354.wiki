@@ -1,20 +1,20 @@
-# Testing
+## <a name="Testing">Testing</a>
 We are using JUnit 4.4 for testing and PowerMock + Mockito for stubs and mocks.
 
-## Best Practices for Unit tests
+### Best Practices for Unit tests
 - Do NOT write all the tests in a single function. create a test function per test (test small pieces of functionality)
 - Test significant functionality (not creating an object and checking if the name is correct)
 - Write asserts with meaningful messages in case of failures
 
 `assertEquals("Active Pokemon should be evolved type", "stage-one", pokemon.getType());`
 
-## Using JUnit Annotations
+### Using JUnit Annotations
 - Use `@BeforeClass` for things that only need to be setup once before all the tests (Cards and Abilities Database for example)
 - Use `@Before` for things that need to be setup before EACH test (Getting a new hand of cards for example)
 - Use `@After` and `@AfterClass` for any tear down
 
-## Mocking and Stubbing 
-### Mocking normal class instances
+### Mocking and Stubbing 
+#### Mocking normal class instances
 Use mockito to mock the class
 
 `Player mockPlayer = Mockito.mock(Player.class);`

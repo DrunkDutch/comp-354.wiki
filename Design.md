@@ -1,4 +1,4 @@
-## Architecture
+# <a name="Architecture">Architecture</a>
 The architecture of this application is based around a standard MVC design with a high level of abstraction surrounding 
 the Model aspect with unitary [View](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java) and 
 [GameController](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/controller/GameController.java)
@@ -43,7 +43,10 @@ In regards to the actual structure of the parsing and creation of the cards and 
 The first grouping which deals with the actual parsing of the line entries in the 2 source files provides the descriptors for the various
 cards and abilities. The second part of the utility functionality deals with the actual creation of the instances of the cards and abilities
 as parsed by the first part of the parser functionality. They are also stored within the various database classes before being handed off to the deck instances assigned to the players.
-## GUI Decisions
+
+[To Table of Contents](#TOC)
+
+# <a name="GUI">GUI Decisions</a>
 
 The majority of the decisions made for the GUI are made to save screen real-estate. It is easy for
 the screen to get cluttered if there is too much information available at the same time, so the GUI

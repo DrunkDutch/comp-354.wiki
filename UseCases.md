@@ -1,4 +1,4 @@
-# Use Cases
+# <a name="UseCases">Use Cases</a>
 
 ## <a name="UC01">UC01</a> - Choosing a deck of cards to start the game
 
@@ -17,8 +17,8 @@ __Status__
 [Completed](https://github.com/DrunkDutch/comp-354/issues/55)
 
 __Pre-Conditions__
-* [REQ01](https://github.com/DrunkDutch/comp-354/wiki/Requirements#REQ01)
-* [REQ02](https://github.com/DrunkDutch/comp-354/wiki/Requirements#REQ02)
+* [REQ01](#REQ01)
+* [REQ02](#REQ02)
 
 __Flow of Events__
 
@@ -110,7 +110,7 @@ __Flow of Events__
 
 __Alternative Flow of Events__
 1. Alternative flow starts at the beginning of the game
-1. Player must have at least one playable pokemon in hand ([See REQ03](https://github.com/DrunkDutch/comp-354/wiki/Requirements#REQ03))
+1. Player must have at least one playable pokemon in hand ([See REQ03](#REQ03))
 1. Player selects pokemon from hand and puts pokemon in active spot
 1. Use case ends when player has an active pokemon
 
@@ -272,7 +272,7 @@ __Subsequent Use Cases__
 
 None
 
-##<a name="UC08">UC08</a> - Attacking the enemy
+## <a name="UC08">UC08</a> - Attacking the enemy
 
 This Use case defines the process of attacking the opposing active Pokemon
 

@@ -1,4 +1,4 @@
-# Compiling and running
+# <a name="Compiling">Compiling and running</a>
 ### To compile the program you will need:
 - Java 8 or later.
 - Maven installed
@@ -7,7 +7,7 @@
 ### Running
 Open the generated jar inside the `./target` folder.
 
-# Contributing to the project
+# <a name="Contributing"> Contributing to the project</a>
 ### Importing to Eclipse
 - On Eclipse, select **File > Import Project > Existing Maven Project** and select the folder where the Repo is located.
 - If necessary, configure the build path so that the source location is pointed to `src/main/java`
