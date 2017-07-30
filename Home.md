@@ -6,7 +6,7 @@ Project Members:
 - Tarik Abou-Saddik
 - Jarrett Werner
 - James Friess
-- Jing Jun
+- Jing Jun Yin
 - Connor Gibson
 - Anthony Dubois
 
