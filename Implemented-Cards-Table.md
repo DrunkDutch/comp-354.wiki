@@ -35,7 +35,7 @@
 | 33  | Machop  | pokemon  |  basic | 43  | ✅  |
 | 34  | Doduo  | pokemon  |  basic | 44,45  | ❌  |
 | 35  | Dodrio  | pokemon  | stage-one(Doduo)  |  46 | ❌  |
-| 36  |  Geodude | pokemon  |  basic | 47,48  | ❌  |
+| 36  |  Geodude | pokemon  |  basic | 47,48  | ✅  |
 | 37  |  Zubat | pokemon  | basic  | 49  |  ✅ |
 | 38  |  Haunter | pokemon  | stage-one(Gastly)  | 50  | ❌  |
 | 39  |  Gastly | pokemon  | basic  | 51  | ❌  |
