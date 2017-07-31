@@ -9,7 +9,7 @@
 | 7  | Goldeen  | Pokemon  | Basic    | 12  | ✅  |
 |8   | Frogadier  | Pokemon  | Stage 1 (Froakie) |  13 | ✅  |
 | 9  | Froakie  | Pokemon  | Basic    | 14  | ✅ |
-| 10  | Cloyster  | Pokemon  | Stage 1 (Shellder)  | 15, 16  | ❌  |
+| 10  | Cloyster  | Pokemon  | Stage 1 (Shellder)  | 15, 16  | ✅  |
 | 11  | Suicune  | Pokemon  | Basic    | 17, 18  | ✅  |
 | 12  | Swanna  | Pokemon  | Stage 1 (Ducklett)  | 19, 20  | ✅  |
 | 13  | Ducklett  | Pokemon  | Basic    | 21  | ✅  |
@@ -18,7 +18,7 @@
 | 16  | Electrike  | Pokemon  | Basic    | 26  | ✅  |
 | 17  | Electivire  | Pokemon  | Stage 1 (Electrike)  | 27, 28  |✅   |
 | 18  | Electabuzz  | Pokemon  | Basic    | 29  | ✅  |
-| 19  | Helioptile  | Pokemon  | Basic    | 14, 30  | ❌  |
+| 19  | Helioptile  | Pokemon  | Basic    | 14, 30  | ✅  |
 | 20  | Tierno  | trainer    | supporter  |  31 | ✅  |
 | 21  | Potion | trainer    | item  |  32 | ✅  |
 | 22  | Misty's Determination  | trainer    | supporter    | 33  | ❌  |
@@ -59,4 +59,4 @@
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
 
-### Total Number of Cards Implemented: 23 
+### Total Number of Cards Implemented: 25 
