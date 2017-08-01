@@ -10,8 +10,8 @@
 | 8  | Thunderbolt  | Damage + Deenergyse  | opponent-active | ❌  |
 | 9  | Rain Splash | Damage  | opponent-active |  ✅ |
 | 10  | Soaking Horn  | Damage + consdition   | opponent-active*  | ❌  |
-| 11  | Reckless Charge  | Damage+  | opponent-active+your-active  | ❌  |
-| 12  | Reckless Charge 2 | Damage+  | opponent-active+your-active    | ❌  |
+| 11  | Reckless Charge  | Damage+  | opponent-active+your-active  | ✅  |
+| 12  | Reckless Charge 2 | Damage+  | opponent-active+your-active    | ✅  |
 | 13  | Cut  | Damage  | opponent-active  | ✅  |
 | 14  | Pound | Damage  | opponent-active  0 | ✅  |
 | 15  | Clamp Crush  | Damage + condition    | opponent-active+  | ❌  |
