@@ -5,7 +5,7 @@
 | 3  | Pikachu  | Pokemon  | Basic    | 5, 6  | ✅  |
 | 4  | Raichu  |Pokemon   | Stage 1 (Pikachu)  | 7, 8  | ❌  |
 | 5  | Shellder  | Pokemon  | Basic    | 9  | ✅  |
-| 6  | Seaking  | Pokemon  | Stage 1 (Goldeen)  | 10, 11  | ❌  |
+| 6  | Seaking  | Pokemon  | Stage 1 (Goldeen)  | 10, 11  | ✅  |
 | 7  | Goldeen  | Pokemon  | Basic    | 12  | ✅  |
 |8   | Frogadier  | Pokemon  | Stage 1 (Froakie) |  13 | ✅  |
 | 9  | Froakie  | Pokemon  | Basic    | 14  | ✅ |
@@ -59,4 +59,4 @@
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
 
-### Total Number of Cards Implemented: 29 
+### Total Number of Cards Implemented: 30 
