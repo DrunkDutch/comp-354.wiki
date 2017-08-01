@@ -53,8 +53,8 @@
 | 51  | Sleep Poison  | applystat  | Condition(Flip)opponent-active | ❌  |
 | 52  | Mine | search  |  |   |
 | 53  | Mud Slap  | damage | opponent-active  |  ✅ |
-| 54  | Earthquake  | damage  | opponent-active + your-bench  | ❌  |
-| 55  | Rock Tumble  | damage  | opponent-active  |  ❌ |
+| 54  | Earthquake  | damage  | opponent-active + your-bench  | ✅  |
+| 55  | Rock Tumble  | damage  | opponent-active  |  ✅ |
 | 56  | Scratch  | damage  |  opponent-active  | ❌ |
 | 57  | Spacing Out | heal  | Condition(flip)your-active  | ❌ |
 | 58  | Scavenge  | deenergize  |   |   |
