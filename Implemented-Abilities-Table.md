@@ -31,7 +31,7 @@
 | 29  | Knuckle Punch 2  | Damage  | opponent-active   | ✅  |
 | 30  | Destructive Beam  | Condition (Flip) + deenergize  | opponent-active   | ❌  |
 | 31  | Tierno  | Draw  | your  | ✅ |
-| 32  | Potion  | Heal  |  your  |  ❌ |
+| 32  | Potion  | Heal  |  your  |  ✅ |
 | 33  | [Misty's Determination](http://shop.tcgplayer.com/pokemon/xy-evolutions/mistys-determination-full-art)  |  Condition (Discard 1 card) + Search + Shuffle | your   |  ❌ |
 | 34  | Pokémon Center Lady  | Heal + Destat  | your  | ❌ |
 | 35  | Clemont  | Search  | your  | ❌  |
@@ -44,7 +44,7 @@
 | 42  | Exhausted Tackle  | damage  | Condition(Flip) ? opponent-active : your-active |  ❌  |
 | 43  | Knuckle Punch  | damage  | opponent-active  | ✅ |
 | 44  | Double Stab  | damage  | Condition(Flip) opponent-active  | ❌   |
-| 45  | Doduo Delivery  | draw | Delivery  | ❌  |
+| 45  | Doduo Delivery  | draw | Delivery  | ✅  |
 | 46  |Fury Attack   |  damage |  opponent-active + 3 * Condition(flip)  | ❌ |
 | 47  |Rollout | damage  | opponent-active  | ✅  |
 | 48  | Flail  |  damage | opponent-active  | ❌ |
