@@ -34,7 +34,7 @@
 | 32  | Potion  | Heal  |  your  |  ✅ |
 | 33  | [Misty's Determination](http://shop.tcgplayer.com/pokemon/xy-evolutions/mistys-determination-full-art)  |  Condition (Discard 1 card) + Search + Shuffle | your   |  ❌ |
 | 34  | Pokémon Center Lady  | Heal + Destat  | your  | ❌ |
-| 35  | Clemont  | Search  | your  | ❌  |
+| 35  | Clemont  | Search  | your  | ✅  |
 | 36  | [Ear Influence](http://www.pojo.com/COTD/2014/Jul/14.shtml)  |  redamage |  opponent  | ❌  |
 | 37  | Psychic | damage*  | opponent-active  | ❌  |
 | 38  | Hug  | damage + applystat |  opponent-active   | ✅  |
@@ -67,7 +67,7 @@
 | 65  | Fake Out |  damage + condition | opponent-active + Condition(flip)  | ❌ |
 | 66  | Ambush | damage  |  opponent-active + Condition(flip) | ❌  |
 | 67  | Floral Crown  | heal | self   | ❌  |
-| 68  | Poké Ball  | search  | your  |  ❌ |
+| 68  | Poké Ball  | search  | your  |  ✅ |
 | 69  | Shauna  |  shuffle + draw |  your | ❌  |
 | 70  | Pokémon Fan Club  |  search + shuffle  |  your  | ❌  |
 | 71  | Switch  |  swap | your-active + your-bench   | ❌  |
