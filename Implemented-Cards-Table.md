@@ -23,7 +23,7 @@
 | 21  | Potion | trainer    | item  |  32 | ✅  |
 | 22  | Misty's Determination  | trainer    | supporter    | 33  | ❌  |
 | 23  | Pokémon Center Lady  | trainer  | supporter  | 34  |  ❌ |
-| 24  |  Clemont | trainer  |  supporter |  35 | ❌  |
+| 24  |  Clemont | trainer  |  supporter |  35 | ✅  |
 | 25  | Lightning  | energy  | Lightning  |   | ✅  |
 | 26  | Water  | energy  | Water  |   | ✅  |
 | 27  | #  |  # |  # | #  | #  |
@@ -49,7 +49,7 @@
 | 47  |  Espurr | pokemon  |  basic | 64  | ✅  |
 | 48  |  Persian |  pokemon | stage-one(Meowth)  | 65,66  | ❌  |
 | 49  | Floral Crown  | trainer  |  item | 67  | ❌  |
-| 50  |  Poké Ball | trainer  | item  |  68 |  ❌ |
+| 50  |  Poké Ball | trainer  | item  |  68 |  ✅ |
 | 51  | Shauna  | trainer  |  supporter | 69  | ❌  |
 | 52  |  Pokémon Fan Club | trainer  |  supporter   | 70 | ❌   |
 | 53  | Switch  |  trainer | item  | 71  |  ❌ |
