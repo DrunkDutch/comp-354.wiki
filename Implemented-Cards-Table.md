@@ -33,8 +33,8 @@
 | 31  | Meowth  | pokemon  | basic  | 41  | ❌  |
 | 32  | Meowth  | pokemon  | basic  | 42  | ❌  |
 | 33  | Machop  | pokemon  |  basic | 43  | ✅  |
-| 34  | Doduo  | pokemon  |  basic | 44,45  | ❌  |
-| 35  | Dodrio  | pokemon  | stage-one(Doduo)  |  46 | ❌  |
+| 34  | Doduo  | pokemon  |  basic | 44,45  | ✅  |
+| 35  | Dodrio  | pokemon  | stage-one(Doduo)  |  46 | ✅  |
 | 36  |  Geodude | pokemon  |  basic | 47,48  | ✅  |
 | 37  |  Zubat | pokemon  | basic  | 49  |  ✅ |
 | 38  |  Haunter | pokemon  | stage-one(Gastly)  | 50  | ❌  |
@@ -59,4 +59,4 @@
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
 
-### Total Number of Cards Implemented: 32 
+### Total Number of Cards Implemented: 34 
