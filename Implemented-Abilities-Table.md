@@ -6,8 +6,8 @@
 | 4  | Flying Elekick| Damage  | opponent-active  |  ✅ |
 | 5  | Nuzzle  | Condition Flip status  |  opponent-active  | ✅ |
 | 6  | Quick Attack  | Flip-status  |  opponent-active   | ✅ |
-| 7  | Circle Circuit  | Damage*  | opponent-active  |  ❌ |
-| 8  | Thunderbolt  | Damage + Deenergyse  | opponent-active | ❌  |
+| 7  | Circle Circuit  | Damage*  | opponent-active  |  ✅ |
+| 8  | Thunderbolt  | Damage + Deenergyse  | opponent-active | ✅  |
 | 9  | Rain Splash | Damage  | opponent-active |  ✅ |
 | 10  | Soaking Horn  | Damage + consdition   | opponent-active*  | ✅  |
 | 11  | Reckless Charge  | Damage+  | opponent-active+your-active  | ✅  |
