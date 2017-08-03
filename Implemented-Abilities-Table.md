@@ -68,9 +68,9 @@
 | 66  | Ambush | damage  |  opponent-active + Condition(flip) | ❌  |
 | 67  | Floral Crown  | heal | self   | ❌  |
 | 68  | Poké Ball  | search  | your  |  ✅ |
-| 69  | Shauna  |  shuffle + draw |  your | ❌  |
+| 69  | Shauna  |  shuffle + draw |  your | ✅  |
 | 70  | Pokémon Fan Club  |  search + shuffle  |  your  | ❌  |
 | 71  | Switch  |  swap | your-active + your-bench   | ❌  |
 | 72  | Energy Switch  | reenergize  | your  | ❌  |
-| 73  | [Red Card](https://bulbapedia.bulbagarden.net/wiki/File:RedCardXY124.jpg)  |  shuffle + draw | opponent:deck    |  ❌ |
+| 73  | [Red Card](https://bulbapedia.bulbagarden.net/wiki/File:RedCardXY124.jpg)  |  shuffle + draw | opponent:deck    |  ✅ |
 | 74  | [Wally](http://www.pokemon.com/us/pokemon-tcg/pokemon-cards/xy-series/xy6/94/)  | search + shuffle  | your  |❌|
