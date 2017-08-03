@@ -14,8 +14,8 @@
 | 12  | Reckless Charge 2 | Damage+  | opponent-active+your-active    | ✅  |
 | 13  | Cut  | Damage  | opponent-active  | ✅  |
 | 14  | Pound | Damage  | opponent-active  0 | ✅  |
-| 15  | Clamp Crush  | Damage + condition    | opponent-active+  | ❌  |
-| 16  | Spike Cannon  | Damage + condition  | opponent-active  | ❌  |
+| 15  | Clamp Crush  | Damage + condition    | opponent-active+  | ✅  |
+| 16  | Spike Cannon  | Damage + condition  | opponent-active  | ✅  |
 | 17  | Spiral Drain  | Damage + Heal  | opponent-active + your-active   | ✅  |
 | 18  | Aurora Beam  | Damage  | opponent-active   | ✅  |
 | 19  | Wing Attack  | Damage  | opponent-active   | ✅  |
