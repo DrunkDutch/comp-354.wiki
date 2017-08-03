@@ -45,7 +45,7 @@
 | 43  | Knuckle Punch  | damage  | opponent-active  | ✅ |
 | 44  | Double Stab  | damage  | Condition(Flip) opponent-active  | ✅   |
 | 45  | Doduo Delivery  | draw | Delivery  | ✅  |
-| 46  |Fury Attack   |  damage |  opponent-active + 3 * Condition(flip)  | ❌ |
+| 46  |Fury Attack   |  damage |  opponent-active + 3 * Condition(flip)  | ✅ |
 | 47  |Rollout | damage  | opponent-active  | ✅  |
 | 48  | Flail  |  damage | opponent-active  | ❌ |
 | 49  | Skill Dive  | damage  | opponent-active  | ✅ |
