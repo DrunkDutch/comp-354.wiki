@@ -22,7 +22,7 @@
 | 20  | Tierno  | trainer    | supporter  |  31 | ✅  |
 | 21  | Potion | trainer    | item  |  32 | ✅  |
 | 22  | Misty's Determination  | trainer    | supporter    | 33  | ❌  |
-| 23  | Pokémon Center Lady  | trainer  | supporter  | 34  |  ❌ |
+| 23  | Pokémon Center Lady  | trainer  | supporter  | 34  |  ✅ |
 | 24  |  Clemont | trainer  |  supporter |  35 | ✅  |
 | 25  | Lightning  | energy  | Lightning  |   | ✅  |
 | 26  | Water  | energy  | Water  |   | ✅  |
@@ -50,11 +50,11 @@
 | 48  |  Persian |  pokemon | stage-one(Meowth)  | 65,66  | ❌  |
 | 49  | Floral Crown  | trainer  |  item | 67  | ❌  |
 | 50  |  Poké Ball | trainer  | item  |  68 |  ✅ |
-| 51  | Shauna  | trainer  |  supporter | 69  | ❌  |
+| 51  | Shauna  | trainer  |  supporter | 69  | ✅  |
 | 52  |  Pokémon Fan Club | trainer  |  supporter   | 70 | ❌   |
 | 53  | Switch  |  trainer | item  | 71  |  ❌ |
 | 54  |  Energy Switch | trainer  | item  | 72  | ❌  |
-| 55  | Red Card  | trainer  | item  |  73 | ❌   |
+| 55  | Red Card  | trainer  | item  |  73 | ✅   |
 | 56  | Wally  | trainer  | supporter  | 74  |  ❌ |
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
