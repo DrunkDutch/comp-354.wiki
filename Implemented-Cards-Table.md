@@ -51,7 +51,7 @@
 | 49  | Floral Crown  | trainer  |  item | 67  | ❌  |
 | 50  |  Poké Ball | trainer  | item  |  68 |  ✅ |
 | 51  | Shauna  | trainer  |  supporter | 69  | ✅  |
-| 52  |  Pokémon Fan Club | trainer  |  supporter   | 70 | ❌   |
+| 52  |  Pokémon Fan Club | trainer  |  supporter   | 70 | ✅   |
 | 53  | Switch  |  trainer | item  | 71  |  ❌ |
 | 54  |  Energy Switch | trainer  | item  | 72  | ✅  |
 | 55  | Red Card  | trainer  | item  |  73 | ✅   |
