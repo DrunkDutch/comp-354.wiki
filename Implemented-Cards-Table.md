@@ -53,10 +53,10 @@
 | 51  | Shauna  | trainer  |  supporter | 69  | ✅  |
 | 52  |  Pokémon Fan Club | trainer  |  supporter   | 70 | ❌   |
 | 53  | Switch  |  trainer | item  | 71  |  ❌ |
-| 54  |  Energy Switch | trainer  | item  | 72  | ❌  |
+| 54  |  Energy Switch | trainer  | item  | 72  | ✅  |
 | 55  | Red Card  | trainer  | item  |  73 | ✅   |
 | 56  | Wally  | trainer  | supporter  | 74  |  ❌ |
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
 
-### Total Number of Cards Implemented: 37
+### Total Number of Cards Implemented: 38
