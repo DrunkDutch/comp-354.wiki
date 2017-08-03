@@ -43,7 +43,7 @@
 | 41  | Act Tough  | damage  | opponent-active + Condition   | ❌  |
 | 42  | Exhausted Tackle  | damage  | Condition(Flip) ? opponent-active : your-active |  ❌  |
 | 43  | Knuckle Punch  | damage  | opponent-active  | ✅ |
-| 44  | Double Stab  | damage  | Condition(Flip) opponent-active  | ❌   |
+| 44  | Double Stab  | damage  | Condition(Flip) opponent-active  | ✅   |
 | 45  | Doduo Delivery  | draw | Delivery  | ✅  |
 | 46  |Fury Attack   |  damage |  opponent-active + 3 * Condition(flip)  | ❌ |
 | 47  |Rollout | damage  | opponent-active  | ✅  |
