@@ -29,7 +29,7 @@
 | 27  | #  |  # |  # | #  | #  |
 | 28  | Meowstic  | pokemon  | stage-one(Espurr)  |  36,37 | ❌  |
 | 29  | Jynx  | pokemon  | basic  | 38  | ✅  |
-| 30  | Jirachi | pokemon  | basic  | 39,40  |  ❌ |
+| 30  | Jirachi | pokemon  | basic  | 39,40  |  ✅  |
 | 31  | Meowth  | pokemon  | basic  | 41  | ❌  |
 | 32  | Meowth  | pokemon  | basic  | 42  | ❌  |
 | 33  | Machop  | pokemon  |  basic | 43  | ✅  |
