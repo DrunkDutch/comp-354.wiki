@@ -69,7 +69,7 @@
 | 67  | Floral Crown  | heal | self   | ❌  |
 | 68  | Poké Ball  | search  | your  |  ✅ |
 | 69  | Shauna  |  shuffle + draw |  your | ✅  |
-| 70  | Pokémon Fan Club  |  search + shuffle  |  your  | ❌  |
+| 70  | Pokémon Fan Club  |  search + shuffle  |  your  | ✅  |
 | 71  | Switch  |  swap | your-active + your-bench   | ❌  |
 | 72  | Energy Switch  | reenergize  | your  | ❌  |
 | 73  | [Red Card](https://bulbapedia.bulbagarden.net/wiki/File:RedCardXY124.jpg)  |  shuffle + draw | opponent:deck    |  ✅ |
