@@ -1,6 +1,6 @@
 | ID | Name  | Type  | Category  | [[Abilities|Implemented-Abilities-Table]]   | Implemented?  |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| 1  | Glameow  | Pokemon  | Basic  | 1, 2  | ❌   |
+| 1  | Glameow  | Pokemon  | Basic  | 1, 2  | ✅   |
 | 2  | Pikachu Libre  | Pokemon  | Basic    | 3, 4  | ✅  |
 | 3  | Pikachu  | Pokemon  | Basic    | 5, 6  | ✅  |
 | 4  | Raichu  |Pokemon   | Stage 1 (Pikachu)  | 7, 8  | ✅  |
@@ -59,4 +59,4 @@
 | 57  | Fight  | energy  |  fight |   | ✅  |
 | 58  | Psychic | energy | psychic  |   | ✅  |
 
-### Total Number of Cards Implemented: 42
+### Total Number of Cards Implemented: 43
