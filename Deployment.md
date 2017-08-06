@@ -1,7 +1,21 @@
 # <a name="Deployment">Deployment</a>
 
+
+## <a name="Deployment-View">Deployment View</a>
+![Deployment Diagram](images/Deployment-Diagram.jpg)
+
+
 The application is deployed as a single all-containing executable JAR file for usage with the latest
-version of the Java 8 JRE. Source code is provided as a Maven project within a git repository
+version of the Java 8 JRE. All required source and configuration files are contained within the executable JAR file. This
+is done so that the program can be deployed and and delivered with the smallest amount of complexity required for the end user.
+This was done partly due to requirements imposed by the client as well as the fact that there was no need to deploy the application
+to a more complex environment such as an Apache Tomcat instance or similar app server as would typically be required for more complex
+applications or those that are designed as web applications.
+
+This ensured that the deployment pyramid is as small as possible, allowing for the user to quickly deploy and use the application
+with little to no additional steps required beyond those needed to install a basic Java Runtime Environment.
+
+Source code is provided as a Maven project within a git repository
 requiring at least Maven 3 or later and the Java 8 JDK. Compiling from source code is done by
 using any Maven lifecycle command that include the Package stage and can be executed from
 the command line from the root folder of the repository using “mvn package” or via built in support for Maven in your IDE of choice. If testing of source code is desired it can be run via the
