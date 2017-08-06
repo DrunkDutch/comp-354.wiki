@@ -12,9 +12,15 @@ section are the [Player class](https://github.com/DrunkDutch/comp-354/blob/maste
  
  From these modules it can be seen that all functionality flows through these classes to be accessed by the user via the 
  [Gameboard.java](https://github.com/DrunkDutch/comp-354/blob/master/src/main/java/com/dmens/pokeno/view/GameBoard.java)
- class. This is best shown via the package diagram included directly below, with the vast majority of inter-package dependencies within 
- the project having the [Card package](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/card) as one of the participants
-![Package-Diagram](images/UML/Diagrams/package.png)
+ class. 
+![Package-Diagram](images/logical.jpg)
+The above logical view diagram is best used to visually described the implementation of a standard Model-View-Controller(MVC)
+architecture. With all interaction between the Models and the Views passing through the single Controller class. From this diagram we can
+also see that there exists a rather sizable Utility collection that contains a variety of packages and classes that provide
+functionality. The primary view class is the GameBoard class, which represents the table-top that holds the decks, play areas and
+other locations associated with playing the Pokemon Trading Card game. The other classes shown as part of the View package deal with the 
+various selection scenarios related to the execution of different effects associated with cards in a manner  that allows for the user
+to be selected with their options as well as pass on their selections to the GameController. 
 
 Some of the key functionality described above is the plethora of [effects](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/effect) and [abilities](https://github.com/DrunkDutch/comp-354/tree/master/src/main/java/com/dmens/pokeno/ability) that are at hand for the user via the various Pokemon and Trainer cards.
 These are further abstracted as various abilities are merely carrier devices for the various effects that are implemented in the game. They are implemented in a manner that allows for the
