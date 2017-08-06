@@ -32,6 +32,13 @@ Surrounding these primary modules are the various classes found in the [Utils](h
 These packages deal almost entirely with aiding in the initial setup of the game and most importantly with the creation and population
 of the decks used by the players in the game.
 
+
+In regards to the various design patterns used through out the application, 5 key patterns are immediately obvious from looking at the source code and the various UML diagrams 
+shown on this and other pages. These patterns are as follows with a brief listing of the usages of them to be expanded upon later.
+* Singleton
+    * Primarily used with the various Services, ServiceHandlers, Databases and the DeckCreator class
+* Factory
+
 The usage of this level of abstraction in regards to the initial setup and deck creation is important since it deals with the parsing
 of user provided input. For security reasons it is always best to sanitize and filter user input to ensure that no 
 un-towards data is provided either knowingly or otherwise (See the common threat of SQL injections and other forms of hostile user input).
